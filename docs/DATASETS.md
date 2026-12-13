@@ -73,7 +73,8 @@ material ask is a pilot rather than the stratum.
 **A treatment-naive SCLC comparator was searched for and found on
 2026-11-12.** The gate review's second open condition names one as the way to
 test whether the state is relapse-associated, and this repository had none.
-GSE138474 (Stewart et al., Cancer Res 2021) is the closest public SCLC
+GSE138474 (cited to Stewart et al., Nat. Cancer 2020, with two libraries
+added with Morris et al., Mol. Cancer 2025) is the closest public SCLC
 comparator that carries a treatment label: 22 solid-tissue libraries from
 patient-derived models, 13 untreated, 2 vehicle-treated and 7 relapsed, with
 several models sampled before and after treatment. Measured on the relapsed
@@ -124,3 +125,15 @@ what is outstanding are in [`DATA-ACCESS-APPLICATIONS.md`](DATA-ACCESS-APPLICATI
 Any use of patient-level data requires institutional review approval and a
 data use agreement covering the relevant registry. This package handles no
 patient data itself.
+
+---
+
+## Corrections
+
+**13 December 2026.** The treatment-naive comparator was attributed to
+"Stewart et al., Cancer Res 2021". No PubMed record carries that title; the
+deposit's citation field names Stewart CA, Gay CM, Xi Y et al., *Nat. Cancer*
+2020, doi:10.1038/s43018-019-0020-z, and its PubMed ID names Morris BB et al.,
+*Mol. Cancer* 2025;24:90, which added two libraries at the series' 26 March 2025
+update. The attribution is corrected; see
+[`GSE138474-TREATMENT-NAIVE-SCLC.md`](GSE138474-TREATMENT-NAIVE-SCLC.md).

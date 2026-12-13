@@ -41,7 +41,7 @@ def test_the_letter_is_plain_text_and_complete(letter: str) -> None:
     assert "](" not in letter
     assert "[HOST]" not in letter
     assert "Dear Mr Strasser" in letter
-    assert letter.rstrip().endswith("roycelam@umich.edu")
+    assert letter.rstrip().endswith("[REQUESTER EMAIL]")
 
 
 def test_the_ask_is_ten_tubes_and_says_what_ten_cannot_do(letter: str) -> None:

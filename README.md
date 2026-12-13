@@ -29,7 +29,7 @@ stands:
 | [D0 window audit](docs/D0-TARGET-WINDOW-AUDIT.md) | Which candidate channels have a therapeutic window in lung? | **CACNA1E and STOML3 ruled out**; no channel has a systemic window; the kill condition had to be re-specified, because bulk tissue cannot decide a state-dependent question |
 | [D1 channel allocation](docs/D1-CHANNEL-ALLOCATION.md) | Would a bulk ion-channel channel earn the read budget it takes from the mutation panel? | Yes for state — **AUC 0.85–0.95** on the burden-normalised enrichment ratio — but only at ≥200 loci, ≥200,000× depth and ≤25% allocation |
 | [State-resolved, SCLC](docs/GSE299684-STATE-EXPRESSION.md) | Is the state electrically marked, in tissue? | **Yes.** PIEZO1 in 39% of state cells against 6% of the surrounding tumour |
-| [State-resolved, NSCLC](docs/GSE353299-STATE-EXPRESSION.md) | Does it cross to EGFR-mutant lung adenocarcinoma? | **Yes, through a different channel** — KCa3.1 at 2.97×, in 25 of 25 patients |
+| [State-resolved, NSCLC](docs/GSE353299-STATE-EXPRESSION.md) | Does it cross to EGFR-mutant lung adenocarcinoma? | **Yes, through a different channel** — KCa3.1 at 2.97×, in 22 of the 23 computable libraries |
 | [Plasma readability](docs/PLASMA-READABILITY.md) | What does the measured per-cell enrichment mean in blood? | The assay-design result is **disease-specific**: enrichment AUC 0.99 in NSCLC-MRD, 0.70 in SCLC, against 0.93 assumed |
 | [Transferability](docs/CHANNEL-TRANSFERABILITY.md) | Does the readout carry to a third dataset? | **Not universally.** A third relapsed-SCLC tumour expresses neither channel at all |
 | [**Treatment-naive SCLC comparator**](docs/GSE138474-TREATMENT-NAIVE-SCLC.md) | Is the state already present before therapy — the comparison K2 needs? | **Measured, and the cohort cannot carry it.** The closest public SCLC comparator with a treatment label (GSE138474) gives a median YAP1(+) state fraction of 0.00193 untreated against 0.00239 relapsed (p = 0.805): the state is absent in *both* arms, so the null says nothing about relapse-association. The route is closed with evidence; **K2 stays not evaluable** |
@@ -108,8 +108,9 @@ Four things follow.
   KCNA3 or "ion channel" in the full text of PMID 42019833. The electrical
   reading of this state was not in the literature because it had not been done.
 - **The channel that carries it is disease-specific.** PIEZO1 in SCLC, KCa3.1
-  in NSCLC — and the leave-one-patient-out range is 2.69–3.64 for KCa3.1 in
-  NSCLC, with the ratio above 1 in 25 of 25 patients.
+  in NSCLC — and the leave-one-library-out range is 2.69–3.64 for KCa3.1 in
+  NSCLC, with all 25 leave-one-library-out ratios above 1 and the per-library
+  ratio above 1 in 22 of the 23 libraries where it can be computed.
 - **The state is drug-emergent, on the authors' own data.** In EGFR-mutant
   NSCLC every minimal-residual-disease library has a KRT17+ fraction between
   0.28 and 0.65, against a treatment-naive median of 0.125.
@@ -155,11 +156,16 @@ Four things follow.
   **one** readout, not three
   ([per-patient audit](docs/PER-PATIENT-AUDIT.md)).
 
-**How universal is the readout?** Across the 39 tumours with a measurable
-malignant compartment, PIEZO1 is detected in **38 (97.4%)** and KCa3.1 in
-**36 (92.3%)**; the exception expresses neither. So a channel-keyed plasma
-assay has a high yield — but the failure mode is real, and it is a *tumour*
-failure rather than a patient failure.
+**How universal is the readout?** Across the 39 libraries whose malignant
+compartment the artefacts score — the 38 of 40 in the two cohorts with a
+computable state group, plus the single library of the third dataset — PIEZO1
+is detected in **38 (97.4%)** and KCa3.1 in **36 (92.3%)**; the exception is
+the third dataset's library, which expresses neither. The two cohort libraries
+the artefacts do not score (GSM9043714, two malignant cells; GSM10173927, 1,134
+malignant cells and no state cells) record no channel detection and are
+excluded rather than counted as negative. So a channel-keyed plasma assay has
+a high yield — but the failure mode is real, and it is a *tumour* failure
+rather than a patient failure.
 
 ### 3. What it means in plasma
 
@@ -397,7 +403,7 @@ exercise:
 - [`docs/D0-TARGET-WINDOW-AUDIT.md`](docs/D0-TARGET-WINDOW-AUDIT.md) — **D0, executed**: the therapeutic-window audit. Two targets ruled out, the systemic-window hypothesis dropped for KCa3.1, and the kill condition re-specified — because bulk tissue cannot decide a state-dependent question
 - [`docs/D1-CHANNEL-ALLOCATION.md`](docs/D1-CHANNEL-ALLOCATION.md) — **D1, executed**: does a bulk ion-channel channel earn its read budget? Yes for state (AUC 0.85–0.95 after burden normalisation), but only at ≥200 loci and ≤25% allocation
 - [`docs/GSE299684-STATE-EXPRESSION.md`](docs/GSE299684-STATE-EXPRESSION.md) — **the state-resolved measurement, executed on public data**: is the relapse-competent state electrically readable? Yes — PIEZO1 marks it at every site including lung; KCa3.1 does not mark it in lung — and the NSCLC replication finds the opposite there, which moves the KCa3.1 arm from "no target" to "no window"
-- [`docs/GSE353299-STATE-EXPRESSION.md`](docs/GSE353299-STATE-EXPRESSION.md) — **the NSCLC replication, executed on public data**: does the electrical reading cross to EGFR-mutant lung adenocarcinoma? Yes, through KCa3.1 (2.97×, in 25 of 25 patients) — and it corrects the SCLC-only conclusion that the KCa3.1 arm was closed for lung
+- [`docs/GSE353299-STATE-EXPRESSION.md`](docs/GSE353299-STATE-EXPRESSION.md) — **the NSCLC replication, executed on public data**: does the electrical reading cross to EGFR-mutant lung adenocarcinoma? Yes, through KCa3.1 (2.97×, in 22 of the 23 computable libraries) — and it corrects the SCLC-only conclusion that the KCa3.1 arm was closed for lung
 - [`docs/GATE-REVIEW.md`](docs/GATE-REVIEW.md) — **the gate review**: the programme's own five kill conditions applied to the measured evidence. K4 has fired (the systemic drug arm is dead), the readout is named per disease, and the two conditions that remain untested are recorded as untested
 - [`docs/PLASMA-ASSAY-SPECIFICATION.md`](docs/PLASMA-ASSAY-SPECIFICATION.md) — **the assay specification**: what is measured, in which analyte, how the signal is attributed to the tumour, the statistic, the panel, the controls and the stop rules — written down before any plasma is opened, and the document the data-access applications are for
 - [`docs/LEUKOCYTE-AUDIT.md`](docs/LEUKOCYTE-AUDIT.md) — **the bulk-plasma audit**: the plasma model had no leukocyte compartment, and adding one inverts the published statistic and leaves the tumour-attributable one at chance — so the assay has to localise the channel transcript to the tumour, which is a requirement the proposal must now carry
@@ -411,7 +417,6 @@ exercise:
 - [`docs/ROADMAP.md`](docs/ROADMAP.md) — what comes next, and the open dependencies
 - [`docs/DATASETS.md`](docs/DATASETS.md) — dataset requirements and access routes
 - [`docs/plco-cdas-submission-package/`](docs/plco-cdas-submission-package/README.md) — **the PLCO CDAS package, ready for the PI and the Signing Official to sign**: every CDAS form field pre-filled, the proposal narrative, the PI cover sheet with its attestations, the Signing Official's letter, the documents checklist, a submission runbook with the field-by-field paste map, and the scoping inquiry — **sent to CDAS on 2026-11-11** as three messages, with the sending record in its §0. The 500-word cap, the required fields, the numbers and the two signature blocks are checked in CI, and `python scripts/build_plco_cdas_pdf.py` prints it from the same markdown
-- [`docs/HOST-INVITATION.md`](docs/HOST-INVITATION.md) — **the letter that asks a host PI to carry the proposal, drafted and not sent**: CDAS requires the Data Access Requestor to be a permanent employee at professor level, which the requester cannot be, so the route needs an institutional PI. The letter states what that person would actually take on, and what the requester would do under it
 - [`docs/DENTON-COLLABORATION-REQUEST.md`](docs/DENTON-COLLABORATION-REQUEST.md) — **the letter to the Michigan PLCO investigator whose subject is the programme's question, drafted and not sent**: Professor Brian Denton, on PLCO-2057, works out how to combine biomarkers into composite tests while balancing diagnostic benefit against the cost of testing, and this programme has a concrete instance of that question with the answer space already fixed. It asks for three things — the PI role, a sponsorship under SPG 601.42, and ten plasma tubes — and attaches the partner summary. It states the two things that are not settled: whether CDAS accepts a sponsored affiliation, and the germline half, whose dbGaP application requires full-time employees
 - [`docs/TAIZHOU-COLLABORATION-REQUEST.md`](docs/TAIZHOU-COLLABORATION-REQUEST.md) — **the letter to the Taizhou investigators, drafted and not sent**: the only published cohort in which a blood test detected cancer in asymptomatic participants up to four years before diagnosis. The cohort has a general written consent, but it excluded full genetic sequencing, and the published record cannot say whether it covers molecular analysis of RNA, which is the analyte this programme reads; the letter asks those two consent questions before it asks for samples, proposes a pilot rather than the stratum, and discloses the assay funder, the competing interests and the released code
 - [`docs/GSE138474-TREATMENT-NAIVE-SCLC.md`](docs/GSE138474-TREATMENT-NAIVE-SCLC.md) — **the treatment-naive SCLC comparator, searched for and measured**: the gate review's second open condition names a treatment-naive SCLC cohort showing the state is already present before therapy as the way to test it, and no such cohort was in the repository. GSE138474 is the closest public one. The state is absent in both its untreated and its relapsed arms (0.00193 against 0.00239, p = 0.805), so the route is closed with evidence and **K2 stays not evaluable** — a cohort that cannot show the effect cannot be read as showing its absence
@@ -459,3 +464,25 @@ dual-licence arrangement used by this account's other bio tooling
   obtain a licence that does not carry the AGPL obligations.
 
 Cite with [`CITATION.cff`](CITATION.cff).
+
+---
+
+## Corrections
+
+**12 December 2026.** Four statements in this file were corrected against the
+committed artefacts; the earlier wording is in the repository's history.
+
+1. **"in 25 of 25 patients" (three places).** The artefact's
+   `leave_one_sample_out.KCNN4` field counts 25 leave-one-library-out pooled
+   ratios, all above one (2.69–3.64) — libraries, not patients. The per-library
+   detection ratio exceeds one in 22 of the 23 libraries where it can be
+   computed, is zero in GSM10173930 (three state cells) and is undefined in
+   GSM10173927 (no state cells) and GSM10173936 (no KCNN4 detected in non-state
+   cells).
+2. **"the 39 tumours with a measurable malignant compartment".** The 39 are
+   libraries whose malignant compartment the artefacts score: the 38 of 40 in
+   the two cohorts with a computable state group, plus the third dataset's
+   single library. The two cohort libraries the artefacts do not score
+   (GSM9043714, two malignant cells; GSM10173927, 1,134 malignant cells and no
+   state cells) record no channel detection and are excluded rather than
+   counted as negative.

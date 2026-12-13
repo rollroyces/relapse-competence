@@ -10,11 +10,11 @@ measured at all, from its deposit and from its authors' repository alike
 ([`CHANNEL-TRANSFERABILITY.md`](CHANNEL-TRANSFERABILITY.md) §2) — so the
 letter would arrive without a named laboratory, and a question about a
 system nobody has is not one a stranger can act on. It is therefore held
-behind [`HOST-INVITATION.md`](HOST-INVITATION.md): a laboratory carrying the
+behind the host invitation: a laboratory carrying the
 state is most likely inside the host's own institution, and one letter to
 one person is a smaller ask than two. The propositions, the perturbation and
 the decision table below are ready to travel as an enclosure.
-**Distinct from** [`HOST-INVITATION.md`](HOST-INVITATION.md), which asks a
+**Distinct from** the host invitation, which asks a
 professor to be the institutional Principal Investigator for a data-access
 application. That letter asks for a signature; this one asks for a
 measurement.
@@ -71,7 +71,7 @@ What I am asking for. Not a commitment. A twenty-minute conversation about wheth
 With thanks for reading this far.
 
 Royce Lam
-roycelam@umich.edu
+[REQUESTER EMAIL]
 <!-- END LABORATORY LETTER -->
 
 ## 3. What to attach

@@ -8,6 +8,11 @@ may not be the PI. An organisation of one appears to have nobody who can
 fill those two roles. That is an inference from the rules, and these tests
 make sure the repository keeps calling it an inference, and that the letter
 asks the question instead of asserting the answer.
+
+The text of the message is not reproduced in this repository: it is held in
+a local copy outside the tracked files, and the repository records it by its
+length and its SHA-256 digest. The tests pin what the record states and
+compare it with the local copy when that copy is present.
 """
 
 from __future__ import annotations
@@ -27,6 +32,15 @@ ARTEFACT = Path("results/application_tracker/application_tracker.json")
 BEGIN = "<!-- BEGIN DBGAP MESSAGE -->"
 END = "<!-- END DBGAP MESSAGE -->"
 
+#: Where the text of the message is held, outside the tracked files.
+LOCAL_COPY = Path("data/_local_only/messages/DBGAP-SCOPING-INQUIRY-message.md")
+
+#: The length and the digest of the message as it stood on the live form.
+VERIFIED_LENGTH = 3392
+VERIFIED_DIGEST = (
+    "a700bd3132af7d53cef49b2328b7be829707edad1891edcef555a0b621417cb7"
+)
+
 
 @pytest.fixture(scope="module")
 def doc() -> str:
@@ -36,7 +50,8 @@ def doc() -> str:
 
 
 @pytest.fixture(scope="module")
-def message(doc: str) -> str:
+def note(doc: str) -> str:
+    """What the repository says about the message, between its markers."""
     return doc.split(BEGIN)[1].split(END)[0].strip()
 
 
@@ -51,25 +66,42 @@ def test_the_document_is_a_draft_and_says_so(doc: str) -> None:
     assert "not part of the PLCO submission package" in doc
 
 
-def test_the_message_is_plain_text_and_complete(message: str) -> None:
+def test_the_note_says_the_text_is_not_in_this_repository(note: str) -> None:
+    assert "not reproduced in this repository" in note
+    assert "local copy outside the repository's tracked files" in note
+
+
+def test_the_record_states_the_message_length_and_it_is_the_length(
+    flat: str, note: str
+) -> None:
+    stated = re.search(r"Plain text, ([\d,]+) characters", flat)
+    assert stated is not None
+    recorded = re.search(r"Length ([\d,]+) characters", note)
+    assert recorded is not None, note
+    assert stated.group(1).replace(",", "") == str(VERIFIED_LENGTH)
+    assert recorded.group(1).replace(",", "") == str(VERIFIED_LENGTH)
+
+
+def test_the_local_copy_is_the_message_that_was_on_the_form() -> None:
+    """The text itself, compared with what the record states.
+
+    Skipped when the local copy is absent, which is the case in CI: the copy
+    is gitignored, so the public tree can be tested without it.
+    """
+    if not LOCAL_COPY.exists():
+        pytest.skip("the local copy of the message is not present")
+    raw = LOCAL_COPY.read_text(encoding="utf-8")
+    assert raw.count(BEGIN) == 1 and raw.count(END) == 1
+    message = raw.split(BEGIN)[1].split(END)[0].strip()
+    assert len(message) == VERIFIED_LENGTH
+    assert hashlib.sha256(message.encode("utf-8")).hexdigest() == VERIFIED_DIGEST
+    # Plain text, and nothing left unfilled.
     assert "**" not in message
     assert "](" not in message
     assert "[TO FILL:" not in message
     assert message.startswith("Dear dbGaP staff,")
-    assert message.endswith("Royce Lam\nroycelam@umich.edu")
     assert len(message) <= 10_000
-
-
-def test_the_record_states_the_message_length_and_it_is_the_length(
-    flat: str, message: str
-) -> None:
-    stated = re.search(r"Plain text, ([\d,]+) characters", flat)
-    assert stated is not None
-    assert stated.group(1).replace(",", "") == str(len(message))
-
-
-def test_the_message_quotes_the_rules_it_depends_on(message: str) -> None:
-    """A question about a rule is only answerable if the rule is quoted."""
+    # A question about a rule is only answerable if the rule is quoted.
     for phrase in (
         "Extramural Investigators must be permanent employees of their "
         "institution",
@@ -82,16 +114,10 @@ def test_the_message_quotes_the_rules_it_depends_on(message: str) -> None:
         "employees",
     ):
         assert phrase in message, phrase
-
-
-def test_the_message_asks_three_numbered_questions(message: str) -> None:
     for number in ("1. ", "2. ", "3. "):
         assert f"\n{number}" in message, number
     assert "phs001286.v5.p2" in message
-
-
-def test_the_message_claims_nothing_that_has_not_happened(message: str) -> None:
-    """It asks, and it says that a no is an answer."""
+    # It asks, and it says that a no is an answer.
     assert (
         "that is a complete answer and it settles the question for me"
         in message
@@ -105,6 +131,11 @@ def test_the_message_claims_nothing_that_has_not_happened(message: str) -> None:
         "you have approved",
     ):
         assert forbidden not in message, forbidden
+    # The sign-off is a name and an e-mail address. The repository records
+    # the address as a placeholder; the text carries the real one.
+    lines = [line for line in message.splitlines() if line.strip()]
+    assert lines[-2].strip() == "Royce Lam"
+    assert "@" in lines[-1] and "REQUESTER EMAIL" not in lines[-1]
 
 
 def test_the_route_is_recorded(flat: str) -> None:
@@ -144,13 +175,13 @@ def test_the_readme_indexes_the_document() -> None:
 
 
 def test_the_record_states_the_digest_of_the_message_on_the_form(
-    flat: str, message: str
+    flat: str, note: str
 ) -> None:
     """The text that was on the live form is pinned by its digest."""
     digests = re.findall(r"\b[0-9a-f]{64}\b", flat)
     assert len(digests) == 1, digests
-    actual = hashlib.sha256(message.encode("utf-8")).hexdigest()
-    assert actual == digests[0], (actual, digests[0])
+    assert digests[0] == VERIFIED_DIGEST
+    assert digests[0] in note
 
 
 def test_the_record_states_that_nothing_has_been_sent(flat: str) -> None:

@@ -476,13 +476,16 @@ class PatientOutcome:
     in time, or when the patient did not relapse."""
 
     electrical_raw: float
-    """Largest electrical read count across draws (burden proxy)."""
+    """Largest electrical read count across the post-baseline draws (burden proxy)."""
 
     electrical_enrichment: float
-    """Per-locus VAF ratio, electrical over mutation, maximised over draws.
+    """Pooled per-locus VAF ratio, electrical over mutation.
 
-    The burden cancels in this ratio, so what remains is the marker
-    enrichment contributed by the state-bearing fraction.
+    Reads are pooled across the post-baseline draws before the two channels'
+    per-locus VAFs are divided, so this is not a per-draw maximum; see
+    ``ElectricalChannelDetector.state_enrichment`` for why. The burden cancels
+    in the ratio, so what remains is the marker enrichment contributed by the
+    state-bearing fraction.
     """
 
     state_fraction: float

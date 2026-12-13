@@ -292,7 +292,7 @@ enrichment.
 | Where | Before | After |
 |---|---|---|
 | The D0b gate | Deferred, awaiting state-resolved expression | **Partly answered.** The state is electrically marked, and the marking is channel- and site-specific |
-| KCa3.1 as a lung drug target | "Conditional — needs tumour-directed delivery" | **Not closed on expression grounds.** In relapsed SCLC the state does not express KCNN4 more than the surrounding lung tumour (ratios 0.92, 0.00, 0.37 across the three lung groupings, four libraries). That is a statement about SCLC and it does not generalise: in EGFR-mutant NSCLC the state expresses KCNN4 2.97× more, in 25 of 25 patients ([`GSE353299-STATE-EXPRESSION.md`](GSE353299-STATE-EXPRESSION.md)). The D0 window verdict — lung expression 12× below minor salivary gland, loss-of-function intolerance, on-target neurological and cardiac liabilities — is unaffected, so the arm's difficulty is the window, not the target |
+| KCa3.1 as a lung drug target | "Conditional — needs tumour-directed delivery" | **Not closed on expression grounds.** In relapsed SCLC the state does not express KCNN4 more than the surrounding lung tumour (ratios 0.92, 0.00, 0.37 across the three lung groupings, four libraries). That is a statement about SCLC and it does not generalise: in EGFR-mutant NSCLC the state expresses KCNN4 2.97× more, in 22 of the 23 computable libraries ([`GSE353299-STATE-EXPRESSION.md`](GSE353299-STATE-EXPRESSION.md)). The D0 window verdict — lung expression 12× below minor salivary gland, loss-of-function intolerance, on-target neurological and cardiac liabilities — is unaffected, so the arm's difficulty is the window, not the target |
 | Piezo1 as a lung drug target | No window vs PIEZO2; no clinical asset | Unchanged. PIEZO1 marks the state in lung (pooled by site), but the D0 window verdict and the absence of any clinical-stage asset still stand |
 | The electrical readout | A bulk channel whose value was assumed | **Grounded.** PIEZO1 is expressed in 39% of state cells against 6% of neighbouring tumour cells; the simulator's assumed 3× electrical fold in state-bearing cells is consistent with the measured 3.4× |
 | The D0/D2 electrical endpoint | "Channel expression per cell type within one tumour" | Executable now, on public data, before any tissue is cut |
@@ -327,6 +327,17 @@ the source paper's own independent signature. Piezo1 marks it at every site
 tested, pooled by site, including lung. KCa3.1 does not mark it in lung — but
 that is a statement about SCLC, and the NSCLC replication
 ([`GSE353299-STATE-EXPRESSION.md`](GSE353299-STATE-EXPRESSION.md)) finds the
-opposite in EGFR-mutant lung, where KCa3.1 marks the state 2.97× and in 25 of
-25 patients. The other candidates are not state markers, and the paper that
-defines this population never looked.
+opposite in EGFR-mutant lung, where KCa3.1 marks the state 2.97× and in 22 of
+the 23 computable libraries. The other candidates are not state markers, and
+the paper that defines this population never looked.
+
+---
+
+## Corrections
+
+**12 December 2026.** Two statements in this document that summarise the
+EGFR-mutant NSCLC result were corrected: "in 25 of 25 patients" now reads "in
+22 of the 23 computable libraries". The 25 counts leave-one-library-out pooled
+ratios in `results/gse353299/state_expression.json`, not patients; the
+per-library detection ratio exceeds one in 22 of the 23 libraries where it can
+be computed. Nothing in this document's own small-cell measurements changed.

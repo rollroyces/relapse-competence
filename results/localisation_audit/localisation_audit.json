@@ -2,8 +2,8 @@
  "audit": {
   "id": "localisation-audit-2026-11",
   "generated_by": "scripts/localisation_audit.py",
-  "generated_at": "2026-11-12T03:51:02.893045+00:00",
-  "git_commit": "f77f5911cc18c90abbe12496cc2c7d5505d6e6c7",
+  "generated_at": "2026-12-12T13:56:45.718664+00:00",
+  "git_commit": "b8108f7fd2867787f097075aa7dc220382904bfe",
   "source_document": "docs/PLASMA-ASSAY-SPECIFICATION.md",
   "patients_per_arm": 800,
   "operating_point": {

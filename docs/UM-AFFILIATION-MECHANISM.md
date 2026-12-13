@@ -4,7 +4,7 @@
 from the page it is attributed to, on that date, with one exception noted in
 §5. Nothing here has been submitted, requested or filed with the University;
 this is a reading of published policy, and the ask that follows from it is in
-[`HOST-INVITATION.md`](HOST-INVITATION.md).
+the host invitation.
 
 **Why this document exists.** The CDAS reply of 2026-11-12 was flat: "you will
 need to find a professor to submit this data request and **you must be part of
@@ -12,9 +12,8 @@ the institution** to be able to have access to CDAS data." The requester holds
 an address at the University of Michigan, where he studied, and holds no
 appointment anywhere. Until 2026-11-13 the programme's understanding was that
 the cheapest route to "part of the institution" was a departmental arrangement
-of some kind, and that its shape was unknown — which is why
-[`HOST-INVITATION.md`](HOST-INVITATION.md) asked the host a question instead of
-proposing a route.
+of some kind, and that its shape was unknown — which is why the host
+invitation asked the host a question instead of proposing a route.
 
 This document answers that question from the University's own published
 policies. **The answer is that the University already has a mechanism, it is

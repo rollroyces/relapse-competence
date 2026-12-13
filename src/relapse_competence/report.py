@@ -16,6 +16,8 @@ import datetime as _dt
 import json
 import os
 import subprocess
+import sys
+from importlib import metadata as _metadata
 from pathlib import Path
 from typing import Any
 
@@ -23,7 +25,7 @@ from .calibration import calibration_provenance, reference_benchmarks
 from .config import SimulationConfig
 from .contracts import require, require_projection_permission
 
-__all__ = ["build_report", "write_report", "git_commit"]
+__all__ = ["build_report", "write_report", "git_commit", "git_modified"]
 
 
 def git_commit(repo_root: Path | None = None) -> str | None:
@@ -42,6 +44,46 @@ def git_commit(repo_root: Path | None = None) -> str | None:
     if out.returncode != 0:
         return None
     return out.stdout.strip() or None
+
+
+def git_modified(repo_root: Path | None = None) -> list[str] | None:
+    """Tracked paths that differ from the recorded commit. ``None`` if unknown.
+
+    Untracked files are deliberately excluded: they are new work rather than a
+    modified code state, and a results file is written after this is read, so
+    the list describes the tree the numbers came from.
+    """
+    root = repo_root or Path(__file__).resolve().parents[2]
+    try:
+        out = subprocess.run(
+            ["git", "-C", str(root), "status", "--porcelain", "--untracked-files=no"],
+            capture_output=True,
+            text=True,
+            timeout=5,
+            check=False,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if out.returncode != 0:
+        return None
+    return [line[3:].strip() for line in out.stdout.splitlines() if line.strip()]
+
+
+def _distribution_version(name: str) -> str | None:
+    """Installed version of a distribution, or ``None`` if it is not installed.
+
+    Read from the metadata rather than by importing the module, so that an
+    optional dependency stays optional: the package requires numpy only.
+    """
+    try:
+        return _metadata.version(name)
+    except _metadata.PackageNotFoundError:
+        return None
+
+
+def _command() -> str:
+    """The invocation in console-script form, e.g. ``relapse-competence sweep``."""
+    return " ".join(["relapse-competence", *sys.argv[1:]])
 
 
 def build_report(
@@ -67,8 +109,12 @@ def build_report(
             "mode": mode,
             "generated_at": _dt.datetime.now(_dt.UTC).isoformat(),
             "git_commit": git_commit(repo_root),
+            "git_modified": git_modified(repo_root),
             "package": "relapse_competence",
             "python": os.sys.version.split()[0],
+            "numpy": _distribution_version("numpy"),
+            "scipy": _distribution_version("scipy"),
+            "command": _command(),
         },
         "claim_scope": claim_scope,
         "config": _config_to_dict(config),

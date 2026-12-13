@@ -128,47 +128,26 @@ has to be tested rather than assumed.
 Plain text, 3,392 characters.
 
 <!-- BEGIN DBGAP MESSAGE -->
-Dear dbGaP staff,
-
-I am scoping a data access request for the PLCO genome-wide association study data, and I cannot answer one question from the published instructions, because the answer decides whether the request can be filed at all. I would like to ask it in a specific form, so that it can be answered yes or no.
-
-What I am asking about. I am a researcher with no current institutional appointment, employed by nobody. NIH provides a route for this: an applicant who is not affiliated with an organisation, or who wants to submit independently, "must complete all the required registrations as though they are an organization", there is no cost for any of those registrations, and NIH describes that route as an option for "independent consultants or other individuals not affiliated with an organization". The registration would produce an organisation of one, with its own institutional e-mail address and its own record in eRA Commons. Whether such an organisation can also supply the people your process needs is exactly what I am asking.
-
-Three of your own rules bear on that, and I would rather ask than assume.
-
-Your Authorized Access page states that "Extramural Investigators must be permanent employees of their institution at a level equivalent to a tenure-track professor or senior scientist", and that "Laboratory staff and trainees such as graduate students and postdoctoral fellows are not permitted to submit project requests". The PLCO programme's own policy for this study adds that the application "includes verification by the institution that the investigators are full time employees".
-
-Your guide to requesting access lists among the common reasons for rejection that the "PI has identified him/herself as the signing official or the IT director for the project", and states that "the signing official's and IT director's emails must be from their organization, instead of a personal email address (for example, a personal gmail address)". The Data Use Certification defines the Institutional Signing Official as "the individual that has institutional authority to legally bind the institution in grants administration matters".
-
-Three questions.
-
-1. If the Principal Investigator holds no appointment, is employed by nobody, and files through an organisation he has registered himself under the NIH route for unaffiliated and independent applicants, will dbGaP accept that organisation as the Requester institution for a data access request for phs001286.v5.p2?
-
-2. If it will, who may serve as the Institutional Signing Official for such an organisation? The signing official must be able to legally bind the institution, and a request in which the Principal Investigator has identified himself as the signing official is rejected, so in an organisation of one there appears to be nobody who can fill that role.
-
-3. And the same question for the IT Director, whose e-mail address must also be organisational rather than personal.
-
-I ask because this is the one route to this data that does not depend on a professor's time, and because I would rather be told no now than after months of paperwork. I am not filing a request and I am not asking for an exception to any rule: if the answer is that an organisation of one cannot request this data, that is a complete answer and it settles the question for me.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of the dbGaP message is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 3,392 characters.
+SHA-256 `a700bd3132af7d53cef49b2328b7be829707edad1891edcef555a0b621417cb7`.
 <!-- END DBGAP MESSAGE -->
 
 **The form was filled and read back on 2026-11-15 at 19:27 HKT.
 The submission has not been made.** The form at
 `https://dbgap.ncbi.nlm.nih.gov/classic/aa/wga.cgi?page=email` was filled
-with the text above, and every field was read back out of the page rather
-than assumed: Name `Royce Lam`, E-mail `roycelam@umich.edu`, Phone left
-empty, and the Question / Comment box holding exactly the text between the
-markers above — 3,392 characters, and the digest
-`a700bd3132af7d53cef49b2328b7be829707edad1891edcef555a0b621417cb7`.
-`scripts/verify_report_consistency.py` recomputes that digest from the
-block between the markers, so an edit to the message breaks the check
-instead of passing unnoticed. **Nothing has been sent.** The form is filled
-and ready; sending it is a separate and irreversible action, and it needs
-an explicit instruction.
+with the message text, and every field was read back out of the page rather
+than assumed: Name `Royce Lam`, E-mail `[REQUESTER EMAIL]`, Phone left
+empty, and the Question / Comment box holding the text recorded between the
+markers above — 3,392 characters, and the SHA-256 digest recorded in that
+note. The digest is recorded so that the text that was on the form can be
+compared with the text held outside this repository
+(`data/_local_only/messages/`); `scripts/verify_report_consistency.py`
+checks that the record states it and only it, and
+`tests/test_dbgap_scoping_inquiry.py` compares it with the local copy when
+that copy is present. **Nothing has been sent.** The form is filled and
+ready; sending it is a separate and irreversible action, and it needs an
+explicit instruction.
 
 ---
 
@@ -176,13 +155,13 @@ an explicit instruction.
 
 1. **Which route.** The form at
    `https://dbgap.ncbi.nlm.nih.gov/classic/aa/wga.cgi?page=email`, with
-   Name `Royce Lam`, E-mail `roycelam@umich.edu`, Phone left blank, and the
+   Name `Royce Lam`, E-mail `[REQUESTER EMAIL]`, Phone left blank, and the
    letter above in the Question / Comment box. Or e-mail to
    `dbgap-help@ncbi.nlm.nih.gov` with the same subject and body.
 2. **The subject.** The form has no subject field; e-mail needs one.
    `Question about Authorized Access for phs001286.v5.p2` names the study
    and the part of the process.
-3. **The reply comes back to `roycelam@umich.edu`**, which is the address
+3. **The reply comes back to `[REQUESTER EMAIL]`**, which is the address
    the form asks for and the one that reads.
 4. **The legacy site is being replaced in fall 2026.** If the form has moved
    by the time this goes out, the e-mail address is the stable route.

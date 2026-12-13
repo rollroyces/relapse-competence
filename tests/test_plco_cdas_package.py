@@ -115,27 +115,38 @@ def test_the_runbook_marks_the_points_a_person_must_cross() -> None:
 
 
 def test_the_scoping_inquiry_goes_first() -> None:
-    """The sample count decides whether the EEMS route is worth pursuing."""
+    """The sample count decides whether the EEMS route is worth pursuing.
+
+    The text of message A is outside the repository, so what the document
+    carries is the record of what it asks (§9.6).
+    """
     inquiry = (PACKAGE / "07-scoping-inquiry.md").read_text()
-    assert "how many" in inquiry.lower()
-    assert "lung cancer" in inquiry.lower()
+    flat = " ".join(inquiry.split())
+    assert (
+        "how many lung-cancer participants have plasma archived from more "
+        "than one screening visit" in flat
+    )
+    assert "message A is the inquiry for it" in flat
     assert "scope question" in inquiry.lower()
 
 
-def test_the_scoping_inquiry_is_paste_ready() -> None:
-    """Two messages, each inside the form's limit, with the fields marked."""
+def test_the_scoping_inquiry_records_the_two_messages() -> None:
+    """Two messages, each inside the form's limit, with the fields marked.
+
+    The texts are not reproduced in the repository: each is recorded by the
+    note between its markers, which states the length of the text held in a
+    local copy outside the tracked files.
+    """
     inquiry = (PACKAGE / "07-scoping-inquiry.md").read_text()
     for tag in ("A", "B"):
         begin = f"<!-- BEGIN MESSAGE {tag} -->"
         end = f"<!-- END MESSAGE {tag} -->"
         assert begin in inquiry and end in inquiry, tag
-        body = inquiry.split(begin)[1].split(end)[0].strip()
-        assert len(body) <= 10_000, tag
-        assert "[TO FILL:" not in body, tag
-        assert "**" not in body, tag
-        sign_lines = [line for line in body.splitlines() if line.strip()]
-        assert "@" in sign_lines[-1], tag
-        assert "@" not in sign_lines[-2], tag
+        note = inquiry.split(begin)[1].split(end)[0].strip()
+        assert "not reproduced in this repository" in note, tag
+        stated = re.search(r"Length ([\d,]+) characters", note)
+        assert stated is not None, tag
+        assert 0 < int(stated.group(1).replace(",", "")) <= 10_000, tag
     for field in (
         "Your Email Address",
         "Select a Subject",
@@ -183,15 +194,20 @@ def test_the_proposal_carries_the_localisation_design() -> None:
     assert "required, not optional" in details or "required, not optional" in narrative
 
 
-def test_the_scoping_inquiry_asks_the_decisive_questions() -> None:
+def test_the_scoping_messages_ask_the_decisive_questions() -> None:
     """The three answers that decide the plasma arm.
 
     The specification makes the matched tumour and a germline sample
     required, because the per-molecule attribution needs each participant's
     own somatic profile and heterozygous positions. An inquiry that does not
-    ask for them cannot produce the answer the proposal depends on.
+    ask for them cannot produce the answer the proposal depends on. The texts
+    are held outside the repository, so this is checked against the local
+    copy and skipped when that copy is absent.
     """
-    inquiry = (PACKAGE / "07-scoping-inquiry.md").read_text()
+    local = Path("data/_local_only/messages/07-scoping-inquiry-messages.md")
+    if not local.exists():
+        pytest.skip("the local copy of the messages is not present")
+    text = local.read_text(encoding="utf-8")
     for phrase in (
         "How many participants were diagnosed with lung cancer",
         "How many have primary tumour tissue archived",
@@ -200,21 +216,35 @@ def test_the_scoping_inquiry_asks_the_decisive_questions() -> None:
         "germline DNA sample",
         "more than one screening visit",
     ):
-        assert phrase in inquiry, phrase
+        assert phrase in text, phrase
 
 
 def test_the_scoping_messages_fit_the_form() -> None:
-    """Plain textarea, 10,000 characters, no markdown, nothing unfilled."""
+    """Plain textarea, 10,000 characters, no markdown, nothing unfilled.
+
+    The record states each message's length; the text itself is held in the
+    local copy, and is compared with the record when that copy is present.
+    """
     inquiry = (PACKAGE / "07-scoping-inquiry.md").read_text()
+    local = Path("data/_local_only/messages/07-scoping-inquiry-messages.md")
+    raw = local.read_text(encoding="utf-8") if local.exists() else None
     for tag in ("A", "B"):
-        body = inquiry.split(f"<!-- BEGIN MESSAGE {tag} -->")[1].split(
-            f"<!-- END MESSAGE {tag} -->"
-        )[0].strip()
-        assert 0 < len(body) <= 10_000, tag
+        begin = f"<!-- BEGIN MESSAGE {tag} -->"
+        end = f"<!-- END MESSAGE {tag} -->"
+        note = inquiry.split(begin)[1].split(end)[0].strip()
+        stated = re.search(r"Length ([\d,]+) characters", note)
+        assert stated is not None, tag
+        length = int(stated.group(1).replace(",", ""))
+        assert 0 < length <= 10_000, tag
+        if raw is None:
+            continue
+        body = raw.split(begin)[1].split(end)[0].strip()
+        assert len(body) == length, tag
         assert "**" not in body, tag
         assert "[TO FILL:" not in body, tag
-        assert body.splitlines()[-2].strip() == "Royce Lam"
-        assert body.splitlines()[-1].strip() == "roycelam@umich.edu"
+        lines = [line for line in body.splitlines() if line.strip()]
+        assert lines[-2].strip() == "Royce Lam", tag
+        assert "@" in lines[-1], tag
 
 
 def test_the_constraints_are_stated() -> None:
@@ -239,17 +269,19 @@ def test_the_sending_record_binds_its_counts_to_the_messages() -> None:
 
     CDAS's contact form issues no inquiry number, so the date and the length
     of each message are the only evidence that the two messages went out. If
-    the quoted length stops matching the message, the record is describing
-    something that was not sent.
+    the quoted length stops matching the length the note records for the
+    message, the record is describing something that was not sent.
     """
     inquiry = (PACKAGE / "07-scoping-inquiry.md").read_text()
     for tag, topic in (
         ("A", "Data Access/Availability"),
         ("B", "Biospecimen Availability"),
     ):
-        body = inquiry.split(f"<!-- BEGIN MESSAGE {tag} -->")[1].split(
+        note = inquiry.split(f"<!-- BEGIN MESSAGE {tag} -->")[1].split(
             f"<!-- END MESSAGE {tag} -->"
         )[0].strip()
+        stated = re.search(r"Length ([\d,]+) characters", note)
+        assert stated is not None, tag
         rows = [
             line.strip()
             for line in inquiry.splitlines()
@@ -260,7 +292,7 @@ def test_the_sending_record_binds_its_counts_to_the_messages() -> None:
         assert len(cells) == 5, cells
         assert cells[1] == "PLCO", cells
         assert cells[2] == topic, cells
-        assert cells[3] == str(len(body)), cells
+        assert cells[3] == stated.group(1).replace(",", ""), cells
         assert cells[4].startswith("2026-11-11"), cells
 
 

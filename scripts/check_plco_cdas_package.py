@@ -307,16 +307,28 @@ def main(argv: list[str] | None = None) -> int:
         "the runbook marks the points an agent cannot cross",
         runbook.count("[GATE]") >= 3,
     )
+    # The text of message A is outside the repository, so what the document
+    # has to carry is the record of what it asks: §9.6 says message A is the
+    # inquiry for the numbers the programme's design needs.
+    flat_inquiry = " ".join(inquiry.split())
     check(
-        "the scoping inquiry asks the sample-count question",
-        "how many" in inquiry.lower() and "lung cancer" in inquiry.lower(),
+        "how many lung-cancer participants have plasma archived from more than "
+        "one screening visit" in flat_inquiry
+        and "message A is the inquiry for it" in flat_inquiry,
+        "the scoping inquiry does not record the sample-count question that "
+        "message A asks",
     )
     check(
-        "the scoping inquiry is not the proposal",
         "scope question" in inquiry.lower()
         and "separate document" in inquiry.lower(),
+        "the scoping inquiry is not the proposal",
     )
-    # The two paste-ready messages, and the form they go into.
+    # The messages, and the form they go into. Their texts are not reproduced
+    # in the repository: each one is recorded by the note between its
+    # markers, which states the length and the SHA-256 digest of the text held
+    # in a local copy outside the tracked files. What can be checked here is
+    # that the note is there, that it says what it is, and that the length it
+    # states is inside the form's limit.
     for tag in ("A", "B", "C", "D", "E"):
         begin = f"<!-- BEGIN MESSAGE {tag} -->"
         end = f"<!-- END MESSAGE {tag} -->"
@@ -325,21 +337,25 @@ def main(argv: list[str] | None = None) -> int:
             continue
         body = inquiry.split(begin)[1].split(end)[0].strip()
         check(
-            f"message {tag} fits the contact form's 10,000-character limit",
-            len(body) <= 10_000,
+            "not reproduced in this repository" in body,
+            f"message {tag}'s note does not say the text is outside the "
+            "repository",
+        )
+        stated_length = re.search(r"Length ([\d,]+) characters", body)
+        check(
+            stated_length is not None,
+            f"message {tag}'s note does not state the length of the message",
         )
         check(
-            f"message {tag} has no field left unfilled",
-            "[TO FILL:" not in body,
+            stated_length is not None
+            and int(stated_length.group(1).replace(",", "")) <= 10_000,
+            f"message {tag} does not fit the contact form's 10,000-character "
+            "limit",
         )
-        sign_lines = [line for line in body.splitlines() if line.strip()]
         check(
-            f"message {tag} is signed with a name and an e-mail address",
-            len(sign_lines) >= 2
-            and "@" in sign_lines[-1]
-            and "@" not in sign_lines[-2],
+            len(re.findall(r"\b[0-9a-f]{64}\b", body)) == 1,
+            f"message {tag}'s note does not state the digest exactly once",
         )
-        check(f"message {tag} does not carry markdown emphasis", "**" not in body)
     for field in ("Your Email Address", "Select a Subject", "Select a Topic", "Message"):
         check(
             f"the scoping inquiry maps the form field {field!r}",
@@ -393,6 +409,7 @@ def main(argv: list[str] | None = None) -> int:
         if begin not in inquiry or end not in inquiry:
             continue
         body = inquiry.split(begin)[1].split(end)[0].strip()
+        stated_length = re.search(r"Length ([\d,]+) characters", body)
         rows = [
             line.strip()
             for line in inquiry.splitlines()
@@ -407,9 +424,11 @@ def main(argv: list[str] | None = None) -> int:
             len(cells) == 5 and cells[1] == "PLCO" and cells[2] == topic,
         )
         check(
-            f"the sending record for message {tag} quotes the length of the "
-            "message that was sent",
-            len(cells) == 5 and cells[3] == str(len(body)),
+            len(cells) == 5
+            and stated_length is not None
+            and cells[3] == stated_length.group(1).replace(",", ""),
+            f"the sending record for message {tag} does not quote the length "
+            "the note records for the message that was sent",
         )
         check(
             f"the sending record for message {tag} carries the date it was sent",
@@ -548,8 +567,8 @@ def main(argv: list[str] | None = None) -> int:
             if name == "Royce Lam":
                 requester_rows += 1
                 check(
-                    email == "roycelam@umich.edu",
-                    f"the requester's row fills in an e-mail address "
+                    email == "[REQUESTER EMAIL]",
+                    f"the requester's row carries the e-mail placeholder "
                     f"({row[1]!r})",
                 )
                 check(

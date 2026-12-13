@@ -94,7 +94,6 @@ def test_the_letters_flag_the_decision_before_sending() -> None:
     for path in (
         "docs/DENTON-COLLABORATION-REQUEST.md",
         "docs/WHOLOMICS-PARTNERSHIP-ENQUIRY.md",
-        "docs/HOST-INVITATION.md",
         "docs/TAIZHOU-COLLABORATION-REQUEST.md",
     ):
         flat = " ".join(Path(path).read_text().split())

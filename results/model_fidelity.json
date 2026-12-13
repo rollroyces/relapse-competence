@@ -1,10 +1,16 @@
 {
   "metadata": {
     "mode": "simulated",
-    "generated_at": "2026-11-06T11:14:53.169737+00:00",
-    "git_commit": "2f9b8edeb20b548bd8e5eb60279fc3cca00446bf",
+    "generated_at": "2026-12-12T13:37:43.201422+00:00",
+    "git_commit": "b8108f7fd2867787f097075aa7dc220382904bfe",
+    "git_modified": [
+      "src/relapse_competence/report.py"
+    ],
     "package": "relapse_competence",
-    "python": "3.14.4"
+    "python": "3.14.4",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "command": "relapse-competence fidelity --patients 800 --outdir results"
   },
   "claim_scope": "Simulated. Each variant turns on one fidelity extension of the published model and recomputes the headline MRD numbers. The published configuration is included as the reference, and the published numbers do not change: the extensions are default-off.",
   "config": {
@@ -31,6 +37,11 @@
     "baseline_volume_cv": 0.9,
     "n_electrical_loci": 0,
     "electrical_fold_change": 3.0,
+    "n_leukocyte_reference_loci": 0,
+    "leukocyte_channel_fraction": 0.0,
+    "attribution_rate": 0.0,
+    "informative_position_rate": 1.0,
+    "informative_positions_mean": 1.0,
     "state_fraction_resistant": 0.25,
     "state_fraction_resistant_sd": 0.12,
     "state_fraction_persistent": 0.1,
@@ -174,7 +185,7 @@
     }
   ],
   "results": {
-    "base_config": "SimulationConfig(regime=<Regime.POST_TREATMENT: 'post_treatment'>, seed=20261106, sequencing_depth=50000, n_loci=50, genome_equivalents_per_ml=300.0, ge_cv=0.267, background_vaf_mean=1e-06, background_vaf_sd=2e-07, chip_prevalence=0.1, chip_vaf=0.001, chip_filtered=True, tumor_vaf_per_mm3=4.5e-10, doubling_time_days=200.0, doubling_time_cv=0.35, residual_fraction=0.02, residual_fraction_sd=0.015, resistant_doubling_time_days=60.0, relapse_volume_threshold_mm3=10000.0, baseline_volume_mm3=20000.0, max_tumour_volume_mm3=5000000.0, baseline_volume_cv=0.9, n_electrical_loci=0, electrical_fold_change=3.0, state_fraction_resistant=0.25, state_fraction_resistant_sd=0.12, state_fraction_persistent=0.1, state_fraction_persistent_sd=0.12, state_fraction_responder=0.0, mutation_clonal_fraction=1.0, n_patients_per_arm=800, sampling_interval_days=90, n_draws=12, shedding_cv=0.45, screening_baseline_mm3=3000.0, n_clones=1, clone_residual_fraction_sd=0.0, clone_doubling_time_cv=0.35, clone_shedding_sd=0.0, growth_model='exponential', relapse_sites=(('lung', 0.4, 1.0), ('bone', 0.2, 0.6), ('liver', 0.2, 1.5), ('brain', 0.15, 3.0), ('other', 0.05, 1.0)), site_shedding_enabled=False, per_locus_background_log_sd=0.0)",
+    "base_config": "SimulationConfig(regime=<Regime.POST_TREATMENT: 'post_treatment'>, seed=20261106, sequencing_depth=50000, n_loci=50, genome_equivalents_per_ml=300.0, ge_cv=0.267, background_vaf_mean=1e-06, background_vaf_sd=2e-07, chip_prevalence=0.1, chip_vaf=0.001, chip_filtered=True, tumor_vaf_per_mm3=4.5e-10, doubling_time_days=200.0, doubling_time_cv=0.35, residual_fraction=0.02, residual_fraction_sd=0.015, resistant_doubling_time_days=60.0, relapse_volume_threshold_mm3=10000.0, baseline_volume_mm3=20000.0, max_tumour_volume_mm3=5000000.0, baseline_volume_cv=0.9, n_electrical_loci=0, electrical_fold_change=3.0, n_leukocyte_reference_loci=0, leukocyte_channel_fraction=0.0, attribution_rate=0.0, informative_position_rate=1.0, informative_positions_mean=1.0, state_fraction_resistant=0.25, state_fraction_resistant_sd=0.12, state_fraction_persistent=0.1, state_fraction_persistent_sd=0.12, state_fraction_responder=0.0, mutation_clonal_fraction=1.0, n_patients_per_arm=800, sampling_interval_days=90, n_draws=12, shedding_cv=0.45, screening_baseline_mm3=3000.0, n_clones=1, clone_residual_fraction_sd=0.0, clone_doubling_time_cv=0.35, clone_shedding_sd=0.0, growth_model='exponential', relapse_sites=(('lung', 0.4, 1.0), ('bone', 0.2, 0.6), ('liver', 0.2, 1.5), ('brain', 0.15, 3.0), ('other', 0.05, 1.0)), site_shedding_enabled=False, per_locus_background_log_sd=0.0)",
     "min_sensitivity_for_depth_requirement": 0.8,
     "variants": [
       {

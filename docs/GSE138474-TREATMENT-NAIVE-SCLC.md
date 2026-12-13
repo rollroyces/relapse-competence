@@ -2,9 +2,12 @@
 
 **Audit ID:** `gse138474-state-expression-2026-11`
 **Date of run:** 2026-11-12
-**Dataset:** GSE138474 — the GEO deposit of Stewart et al., *Single-cell analyses
-reveal increasing intratumoral heterogeneity as an essential component of
-treatment resistance in small cell lung cancer*, Cancer Res 2021
+**Dataset:** GSE138474 — the GEO deposit cited to Stewart CA, Gay CM, Xi Y et
+al., *Single-cell analyses reveal increased intratumoral heterogeneity after the
+onset of therapy resistance in small-cell lung cancer*, Nat. Cancer 2020,
+doi:10.1038/s43018-019-0020-z; two libraries (GSM4851437, GSM4851438) were
+added at the series' 26 March 2025 update with Morris BB et al., *Mol. Cancer*
+2025;24:90, doi:10.1186/s12943-025-02291-0
 **Reproduce:** `python scripts/gse138474_state_expression.py`
 **Machine-readable artefacts:** `results/gse138474/state_expression.json`,
 `results/gse138474/state_expression.tsv`
@@ -156,12 +159,14 @@ For scale, the same state call on the relapsed human cohort
 detected genes everywhere, and the state fraction could fall without the
 state being absent. The median library here detects **3,246 genes per cell**
 in the untreated arm, 3,214 in the vehicle arm and 3,494 in the relapsed arm;
-the relapsed human cohort's median is 3,787 genes per cell for YAP1(−) cells
+the relapsed human cohort's median is 3,787.5 genes per cell for YAP1(−) cells
 and 5,574 for YAP1(+) cells. The libraries are of comparable depth, so the
-low state fraction is not a sequencing-depth artefact. (Two libraries are
-much shallower — `GSM4104147` at 456 genes per cell and the three circulating
-tumour-cell libraries at 457–619 — and are excluded from the arm medians or
-reported separately.)
+low state fraction is not a sequencing-depth artefact. (The three
+circulating-tumour-cell libraries, at 457–619 genes per cell, are reported
+separately and are not in the arm medians. One untreated library,
+`GSM4104147`, is also shallow at 456 genes per cell and stays in the untreated
+arm, so it sits inside that arm's 3,246 median; without it the median would be
+3,260.5.)
 
 **The state-validation signature.** The call reproduces the paper's
 independent surface-target signature in the libraries where there are enough
@@ -264,3 +269,32 @@ so a re-run is instant; `--force` re-measures from the network. The
 per-library table in the artefact and the TSV are checked against each other
 in `tests/test_gse138474_state_expression.py`, and the report's numbers are
 checked against the artefact in `scripts/verify_report_consistency.py`.
+
+---
+
+## Corrections
+
+**13 December 2026.** §5 gave the relapsed human cohort's median complexity
+as 3,787 genes per cell, which truncated the stored median of 3,787.5
+(`results/gse299684/state_expression.json`,
+`complexity_control.median_genes_detected_yap1_negative`). The number is now
+reported as stored; nothing else in §5 changes.
+
+**13 December 2026 (second correction).** §5's parenthetical said the shallow
+libraries "are excluded from the arm medians or reported separately". The three
+circulating-tumour-cell libraries are indeed reported separately, but
+`GSM4104147` (456 genes per cell, 34,498 cells) is one of the 13 untreated-arm
+libraries and sits inside that arm's 3,246 median; without it the median would
+be 3,260.5. The parenthetical now says which is which; the medians are
+unchanged.
+
+**13 December 2026 (third correction).** The dataset header above, the
+script's docstring and its `dataset.paper` string, the artefact's stored value
+and `docs/DATASETS.md` attributed the deposit to "Stewart et al., … Cancer Res
+2021". No PubMed record carries that title and no *Cancer Res.* 2021 paper by
+Stewart CA exists; the title is GSE138267's own GEO series title. The deposit's
+citation field names Stewart CA, Gay CM, Xi Y et al., *Nat. Cancer* 2020,
+doi:10.1038/s43018-019-0020-z, and its PubMed ID names Morris BB et al., *Mol.
+Cancer* 2025;24:90, doi:10.1186/s12943-025-02291-0, which added GSM4851437 and
+GSM4851438 at the series' 26 March 2025 update. All of them now carry that
+attribution; nothing in the analysis changes.

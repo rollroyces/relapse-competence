@@ -56,8 +56,8 @@ proposal, and a Signing Official who can sign for the institution. The
 package's PI cover sheet cannot be completed until that person exists, which
 is why its fields are still markers.
 
-The letter that asks such a person is drafted and waiting for review:
-[`HOST-INVITATION.md`](HOST-INVITATION.md). It has not been sent to anyone.
+The letter that asks such a person is drafted and waiting for review.
+It has not been sent to anyone.
 It states what the PI would actually be taking on — registering, reviewing
 and submitting, the renewal and the close-out, and the institution's DTUA —
 because a request that hides those is a request that ends in a no, and the
@@ -233,8 +233,7 @@ in message G. What has changed is that the question is now answerable in the
 favourable direction, and the host letter can offer a named arrangement
 rather than an open question. The evidence chain, with quotations, and what it
 does *not* establish, is in
-[`UM-AFFILIATION-MECHANISM.md`](UM-AFFILIATION-MECHANISM.md); the letter that
-carries it is [`HOST-INVITATION.md`](HOST-INVITATION.md).
+[`UM-AFFILIATION-MECHANISM.md`](UM-AFFILIATION-MECHANISM.md).
 
 One institution would then carry all three PLCO routes: the data Transfer and
 Use Agreement for the clinical data, the Material Transfer Agreement for the
@@ -840,7 +839,7 @@ uncertainty. The plasma cohorts would measure that distribution directly.
 
 | # | Prerequisite | Owner | Status | Applies to |
 |---|---|---|---|---|
-| 1 | Institutional email address for the PI | PI | confirmed — `roycelam@umich.edu` carried both scoping inquiries on 2026-11-11 | all |
+| 1 | Institutional email address for the PI | PI | confirmed — the requester's own institutional address carried both scoping inquiries on 2026-11-11 | all |
 | 2 | PI curriculum vitae | PI | not started | all |
 | 3 | Institutional letter of support on headed paper | Signing Official | not started | PLCO-DATA, PLCO-EEMS |
 | 4 | Ethics determination for secondary use of human plasma | PI | not started | all |

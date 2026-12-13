@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Is the relapse-competent state already present before therapy?
 
-GSE138474 (Stewart et al., *Single-cell analyses reveal increasing
-intatumoral heterogeneity as an essential component of treatment resistance in
-small cell lung cancer*, Cancer Res 2021) is the treatment-naive comparator
+GSE138474 (cited to Stewart CA, Gay CM, Xi Y et al., *Single-cell analyses
+reveal increased intratumoral heterogeneity after the onset of therapy
+resistance in small-cell lung cancer*, Nat. Cancer 2020,
+doi:10.1038/s43018-019-0020-z; two libraries added with Morris BB et al.,
+Mol. Cancer 2025;24:90) is the treatment-naive comparator
 this programme was missing. Its GEO record labels every library with the
 treatment that model received — ``untreated``, ``vehicle-treated``,
 ``cisplatin, relapsed``, ``talazoparib, relapsed``, ``prexasertib,
@@ -931,9 +933,12 @@ def main(argv: list[str] | None = None) -> int:
         "dataset": {
             "accession": "GSE138474",
             "paper": (
-                "Stewart et al., Single-cell analyses reveal increasing "
-                "intratumoral heterogeneity as an essential component of "
-                "treatment resistance in small cell lung cancer, Cancer Res 2021"
+                "Stewart CA, Gay CM, Xi Y et al., Single-cell analyses reveal "
+                "increased intratumoral heterogeneity after the onset of therapy "
+                "resistance in small-cell lung cancer, Nat. Cancer 2020, "
+                "doi:10.1038/s43018-019-0020-z; GSM4851437 and GSM4851438 added "
+                "with Morris BB et al., Mol. Cancer 2025;24:90, "
+                "doi:10.1186/s12943-025-02291-0"
             ),
             "organism": "Homo sapiens",
             "platform": "GPL11154",

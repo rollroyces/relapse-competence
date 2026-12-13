@@ -56,13 +56,29 @@ after normalisation, with the state fraction `f` among malignant cells.
 | SCLC / PIEZO1 | 0.2591 | 0.0770 | 0.1386 | 0.104 | 1.87 | 0.14% | 0.41% | 1.41% | 4.52% |
 
 The last four columns are the share of a bulk plasma channel measurement that
-the state-bearing fraction contributes, if the plasma cfDNA pool is a fraction
-tumour DNA and the rest leukocyte. At the tumour fractions a real MRD cohort
+the state-bearing fraction contributes in excess of the other-malignant
+level, if the plasma cfDNA pool is a fraction tumour DNA and the rest
+leukocyte. At the tumour fractions a real MRD cohort
 sits at, the state is a **two per cent** perturbation of a bulk KCa3.1
 measurement in EGFR-mutant NSCLC, and half a per cent in relapsed SCLC. The
 SCLC/Piezo1 row is the worse case: the tumour's *average* Piezo1 level there,
 0.0960, is below the leukocyte level of 0.1386, so a bulk plasma Piezo1
 measurement in that disease reads leukocyte rather than tumour.
+
+> **Correction (12 December 2026).** The four share columns carried no formula
+> in this document, and neither audit script computes them. They are reproduced
+> exactly by
+> `t · f · (L_state − L_other) / (t · [f · L_state + (1 − f) · L_other] + (1 − t) · L_leukocyte)`
+> with the levels and the state fraction `f` in this table — that is, the share
+> of a bulk channel measurement contributed by the state's channel signal *in
+> excess of* the other-malignant level. With the state's full level in the
+> numerator instead, `t · f · L_state / (…)`, the same calculation gives 0.94,
+> 2.79, 9.10 and 25.63% for NSCLC/KCNN4, 0.26, 0.76, 2.53 and 7.41% for
+> SCLC/KCNN4 and 0.20, 0.59, 2.01 and 6.43% for SCLC/PIEZO1. The two forms
+> differ by the constant factor `(fold − 1)/fold` — 0.730, 0.608 and 0.703 for
+> the three rows. The manuscript reports the full-level form, at the measured
+> blood leukocyte level rather than the tumour-infiltrating immune level, which
+> gives 2.01, 5.82, 17.21 and 39.10% for NSCLC/KCNN4.
 
 ## 3. Why the published statistic cannot survive this
 
@@ -284,9 +300,12 @@ data being requested.
 
 ## 9. Limitations
 
-- The leukocyte compartment is a single parameter: the share of the electrical
-  locus's signal that is leukocyte-derived. It does not model the cfDNA
-  transcript pool's composition, so it is a bounding device rather than a
+- The leukocyte compartment is a single parameter: the leukocyte's channel
+  level in the units the tumour's own channel signal is measured in, which the
+  simulator multiplies by the part of the pool that is not tumour. It is a
+  level ratio, not a share of the electrical locus's signal — the tumour's own
+  infiltrate measures 1.542 in these units, above 1 — and it does not model the
+  cfDNA transcript pool's composition, so it is a bounding device rather than a
   measurement.
 - The reference loci are assumed to carry the same leukocyte signal as the
   channel, which is the optimistic case: a leukocyte-restricted transcript such

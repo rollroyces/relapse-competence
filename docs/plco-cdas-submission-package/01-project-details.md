@@ -132,7 +132,7 @@ cannot be added here.
 |---|---|---|---|
 | `[PI]` | `[PI]` | `[PI]` | Principal Investigator |
 | `[PI]` | `[PI]` | `[PI]` | Co-investigator |
-| Royce Lam | `roycelam@umich.edu` | `[PI]` | Analyst |
+| Royce Lam | `[REQUESTER EMAIL]` | `[PI]` | Analyst |
 
 The requester's own row is here because CDAS's list is of users **at the
 PI's institution**, and his institution is the PI's institution. It is the

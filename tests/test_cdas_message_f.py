@@ -5,6 +5,11 @@ questions the published instructions do not answer, two of which decide
 whether the PAR route is available on the programme's own timeline. It has to
 stay honest about being unsent, and the length it claims has to be the
 length of the text it claims to describe.
+
+The text of the draft is not reproduced in this repository: it is held in a
+local copy outside the tracked files, and the repository records it by its
+length and its SHA-256 digest. The tests pin what the record states and
+compare it with the local copy when that copy is present.
 """
 
 from __future__ import annotations
@@ -16,8 +21,24 @@ from pathlib import Path
 import pytest
 
 INQUIRY = Path("docs/plco-cdas-submission-package/07-scoping-inquiry.md")
-INVITATION = Path("docs/HOST-INVITATION.md")
 ARTEFACT = Path("results/application_tracker/application_tracker.json")
+
+#: Where the text of the messages is held, outside the tracked files.
+LOCAL_COPY = Path("data/_local_only/messages/07-scoping-inquiry-messages.md")
+
+
+def _note(inquiry: str, tag: str) -> str:
+    """What the repository says about a message, between its markers."""
+    begin = f"<!-- BEGIN MESSAGE {tag} -->"
+    end = f"<!-- END MESSAGE {tag} -->"
+    assert begin in inquiry and end in inquiry
+    return inquiry.split(begin)[1].split(end)[0].strip()
+
+
+def _stated_length(note: str) -> int:
+    recorded = re.search(r"Length ([\d,]+) characters", note)
+    assert recorded is not None, note
+    return int(recorded.group(1).replace(",", ""))
 
 
 @pytest.fixture(scope="module")
@@ -26,36 +47,31 @@ def inquiry() -> str:
 
 
 @pytest.fixture(scope="module")
-def message(inquiry: str) -> str:
-    begin = "<!-- BEGIN MESSAGE F -->"
-    end = "<!-- END MESSAGE F -->"
-    assert begin in inquiry and end in inquiry
-    return inquiry.split(begin)[1].split(end)[0].strip()
+def note(inquiry: str) -> str:
+    return _note(inquiry, "F")
 
 
-def test_the_draft_is_delimited_plain_and_within_the_limit(message: str) -> None:
-    assert 0 < len(message) <= 10_000
-    assert "**" not in message
-    assert "[TO FILL:" not in message
+@pytest.fixture(scope="module")
+def g_note(inquiry: str) -> str:
+    return _note(inquiry, "G")
 
 
-def test_the_stated_length_is_the_length_of_the_draft(inquiry: str, message: str) -> None:
+def test_the_draft_is_delimited_and_its_note_is_within_the_limit(note: str) -> None:
+    assert "not reproduced in this repository" in note
+    assert "local copy outside the repository's tracked files" in note
+    assert 0 < _stated_length(note) <= 10_000
+
+
+def test_the_stated_length_is_the_length_the_note_records(
+    inquiry: str, note: str
+) -> None:
     stated = re.search(r"\*\*Characters:\*\*\s*([\d,]+)", inquiry)
     assert stated is not None
-    assert stated.group(1).replace(",", "") == str(len(message))
+    assert stated.group(1).replace(",", "") == str(_stated_length(note))
 
 
-def test_the_draft_commits_to_nothing(inquiry: str, message: str) -> None:
+def test_the_draft_commits_to_nothing(inquiry: str) -> None:
     assert "drafted, not sent" in inquiry
-    assert "I am not filing either application yet" in message
-
-
-def test_the_draft_asks_the_four_questions(message: str) -> None:
-    for number in ("1.", "2.", "3.", "4."):
-        assert f"\n{number} " in message, number
-    assert "Request Form for Specimen Verification" in message
-    assert "October 8, 2027" in message
-    assert "December 8, 2026" in message
 
 
 def test_the_tracker_records_the_draft_as_unsent() -> None:
@@ -72,26 +88,25 @@ def test_the_tracker_records_the_draft_as_unsent() -> None:
     assert not steps[0]["Status"].startswith("done")
 
 
-def test_message_g_is_drafted_and_asks_the_open_question(inquiry: str) -> None:
+def test_message_g_is_drafted_and_its_note_is_recorded(
+    inquiry: str, g_note: str
+) -> None:
     """Message G asks what "part of the institution" requires, and is unsent."""
     assert "Message G" in inquiry
     assert "drafted, not sent" in inquiry
-    body = inquiry.split("<!-- BEGIN MESSAGE G -->")[1]
-    body = body.split("<!-- END MESSAGE G -->")[0].strip()
-    assert "**" not in body
-    assert "[TO FILL:" not in body
-    assert len(body) <= 10_000
-    assert "approved-users list" in body
-    assert "current appointment" in body
+    assert "not reproduced in this repository" in g_note
+    assert 0 < _stated_length(g_note) <= 10_000
 
 
-def test_the_state_of_message_g_is_bound_to_its_text(inquiry: str) -> None:
-    body = inquiry.split("<!-- BEGIN MESSAGE G -->")[1]
-    body = body.split("<!-- END MESSAGE G -->")[0].strip()
-    section = inquiry.split("## 11. Message G")[-1]
+def test_the_state_of_message_g_is_bound_to_its_text(
+    inquiry: str, g_note: str
+) -> None:
+    rest = inquiry.split("## 11. Message G", 1)[1]
+    end = rest.find("\n## ")
+    section = rest if end == -1 else rest[:end]
     stated = re.search(r"\*\*Characters:\*\*\s*([\d,]+)", section)
     assert stated is not None
-    assert stated.group(1).replace(",", "") == str(len(body))
+    assert stated.group(1).replace(",", "") == str(_stated_length(g_note))
 
 
 def test_the_tracker_records_the_g_step() -> None:
@@ -107,12 +122,30 @@ def test_the_tracker_records_the_g_step() -> None:
     assert "drafted, not sent" in steps[0]["Status"]
 
 
-def test_the_host_letter_asks_for_the_mechanism_not_only_the_signature() -> None:
-    host = INVITATION.read_text()
-    letter = host.split("<!-- BEGIN HOST LETTER -->")[1]
-    letter = letter.split("<!-- END HOST LETTER -->")[0]
-    # The letter settles the standing question by naming the arrangement
-    # rather than asking what standing would be needed.
-    assert "what standing at your institution would let me reach the data" in letter
-    assert "would you and your department sponsor me" in letter
-    assert "The instructions allow an assistant professor" in letter
+def test_the_local_copies_are_the_drafts_the_record_describes(
+    note: str, g_note: str
+) -> None:
+    """The drafts themselves, compared with what the record states.
+
+    Skipped when the local copy is absent, which is the case in CI: the copy
+    is gitignored, so the public tree can be tested without it.
+    """
+    if not LOCAL_COPY.exists():
+        pytest.skip("the local copy of the messages is not present")
+    raw = LOCAL_COPY.read_text(encoding="utf-8")
+    draft = _note(raw, "F")
+    assert len(draft) == _stated_length(note)
+    assert "**" not in draft
+    assert "[TO FILL:" not in draft
+    assert "I am not filing either application yet" in draft
+    for number in ("1.", "2.", "3.", "4."):
+        assert f"\n{number} " in draft, number
+    assert "Request Form for Specimen Verification" in draft
+    assert "October 8, 2027" in draft
+    assert "December 8, 2026" in draft
+    message_g = _note(raw, "G")
+    assert len(message_g) == _stated_length(g_note)
+    assert "**" not in message_g
+    assert "[TO FILL:" not in message_g
+    assert "approved-users list" in message_g
+    assert "current appointment" in message_g

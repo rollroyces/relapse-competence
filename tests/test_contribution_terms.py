@@ -104,7 +104,6 @@ def test_each_letter_asks_to_be_named_and_still_refuses_authorship() -> None:
     for path, marker in (
         ("docs/DENTON-COLLABORATION-REQUEST.md", "Denton letter"),
         ("docs/WHOLOMICS-PARTNERSHIP-ENQUIRY.md", "Wholomics letter"),
-        ("docs/HOST-INVITATION.md", "host letter"),
     ):
         text = " ".join(Path(path).read_text().split())
         assert "that the application name me" in text, marker

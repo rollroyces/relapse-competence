@@ -149,12 +149,12 @@ class ElectricalChannelDetector:
 
     ``state_enrichment``
         The per-locus VAF ratio between the electrical channel and the
-        mutation channel, maximised over draws. Dividing by the mutation
-        channel's per-locus VAF cancels the shared burden, leaving only the
-        marker enrichment contributed by the state-bearing fraction. **This is
-        the quantity that carries state information independently of tumour
-        amount**, and it is the one that decides whether the channel earns its
-        read budget.
+        mutation channel, pooled across the post-baseline draws. Dividing by
+        the mutation channel's per-locus VAF cancels the shared burden,
+        leaving only the marker enrichment contributed by the state-bearing
+        fraction. **This is the quantity that carries state information
+        independently of tumour amount**, and it is the one that decides
+        whether the channel earns its read budget.
     """
 
     def __init__(self, read_threshold: int = 3) -> None:

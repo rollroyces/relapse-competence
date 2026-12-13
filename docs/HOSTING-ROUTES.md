@@ -12,9 +12,9 @@ need to find a professor to submit this data request and you must be part of
 the institution to be able to have access to CDAS data". The programme's
 reading, recorded before this document, was that the only way to satisfy the
 second clause was to be adopted by an institution: an address is not enough,
-an appointment or a sponsorship is. That reading drove the host invitation at
-[`HOST-INVITATION.md`](HOST-INVITATION.md), which asks one professor to carry
-both the proposal and the requester's standing.
+an appointment or a sponsorship is. That reading drove the host invitation,
+which asks one professor to carry both the proposal and the requester's
+standing.
 
 **The reading was too narrow, and CDAS's own approved-project list says so.**
 Three kinds of Principal Investigator on that list are in, or close to, the

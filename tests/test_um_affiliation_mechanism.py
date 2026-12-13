@@ -18,7 +18,6 @@ import pytest
 
 MECHANISM = Path("docs/UM-AFFILIATION-MECHANISM.md")
 APPLICATIONS = Path("docs/DATA-ACCESS-APPLICATIONS.md")
-INVITATION = Path("docs/HOST-INVITATION.md")
 INQUIRY = Path("docs/plco-cdas-submission-package/07-scoping-inquiry.md")
 ARTEFACT = Path("results/application_tracker/application_tracker.json")
 
@@ -149,57 +148,37 @@ def test_the_fact_table_records_the_mechanism_and_its_limits() -> None:
     assert "Special Collections" in library
 
 
-def test_the_host_letter_names_the_mechanism_rather_than_asking_about_it() -> None:
-    """A professor asked to invent a standing will not invent one."""
-    text = INVITATION.read_text()
-    letter = text.split("<!-- BEGIN HOST LETTER -->")[1]
-    letter = letter.split("<!-- END HOST LETTER -->")[0].strip()
-    assert "601.42" in letter
-    assert "Covered Visitors" in letter
-    assert '"a U-M alum"' in letter
-    assert "who do not hold a U-M appointment" in letter
-    assert "Sponsor System" in letter
-    assert "uniqname with a UMID" in letter
-    assert "would you and your department sponsor me" in letter
-    assert "two years at a time, renewable" in letter
-    assert "it is not employment" in letter
-    assert "I have attached the policy references" in letter
-    # The letter asks a question the host can answer with a yes or a no.
-    assert "if that is not how your department does it, what is?" in letter
-    # It does not claim NCI has already accepted the arrangement.
-    assert "you have confirmed" not in letter
-    assert "you have already accepted" not in letter
-
-
 def test_message_g_puts_the_specific_arrangement_to_cdas() -> None:
-    """A question that names the arrangement can be answered yes or no."""
+    """A question that names the arrangement can be answered yes or no.
+
+    The text of the message is held outside this repository, so what is
+    checked here is the record of what it asks: the section names SPG 601.42
+    and says that CDAS has not been asked whether a sponsored affiliation
+    counts. The text itself is compared with the record in
+    tests/test_cdas_message_g.py when the local copy is present.
+    """
     text = INQUIRY.read_text()
-    body = text.split("<!-- BEGIN MESSAGE G -->")[1]
-    body = body.split("<!-- END MESSAGE G -->")[0].strip()
-    assert "601.42" in body
-    assert "Covered Visitors" in body
-    assert "sponsored affiliation" in body
-    assert "creates no HR appointment" in body
-    assert "Would a researcher holding a sponsored affiliation" in body
+    rest = text.split("## 11. Message G", 1)[1]
+    end = rest.find("\n## ")
+    section = " ".join((rest if end == -1 else rest[:end]).split())
+    assert "SPG 601.42, Covered Visitors" in section
+    assert "sponsored academic affiliation" in section
+    assert "no HR appointment" in section
+    assert "whether a sponsored affiliation counts" in section
     # It asks; it does not assert an answer.
-    assert "you have confirmed" not in body
-
-
-def test_message_g_still_asks_the_original_two_questions() -> None:
-    """The new question is added to the old ones, not substituted for them."""
-    text = INQUIRY.read_text()
-    body = text.split("<!-- BEGIN MESSAGE G -->")[1]
-    body = body.split("<!-- END MESSAGE G -->")[0].strip()
-    assert "approved-users list" in body
-    assert "current appointment" in body
-    assert "former student of the institution" in body
+    assert "you have confirmed" not in section
 
 
 def test_message_g_length_is_stated_and_true() -> None:
+    """The record's length is the length the note records for the text."""
     text = INQUIRY.read_text()
-    body = text.split("<!-- BEGIN MESSAGE G -->")[1]
-    body = body.split("<!-- END MESSAGE G -->")[0].strip()
-    section = text.split("## 11. Message G")[-1]
+    note = text.split("<!-- BEGIN MESSAGE G -->")[1]
+    note = note.split("<!-- END MESSAGE G -->")[0].strip()
+    rest = text.split("## 11. Message G", 1)[1]
+    end = rest.find("\n## ")
+    section = rest if end == -1 else rest[:end]
     stated = re.search(r"\*\*Characters:\*\*\s*([\d,]+)", section)
+    recorded = re.search(r"Length ([\d,]+) characters", note)
     assert stated is not None
-    assert stated.group(1).replace(",", "") == str(len(body))
+    assert recorded is not None, note
+    assert stated.group(1).replace(",", "") == recorded.group(1).replace(",", "")

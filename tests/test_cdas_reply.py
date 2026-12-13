@@ -18,7 +18,6 @@ import pytest
 ARTEFACT = Path("results/application_tracker/application_tracker.json")
 REPORT = Path("docs/DATA-ACCESS-APPLICATIONS.md")
 INQUIRY = Path("docs/plco-cdas-submission-package/07-scoping-inquiry.md")
-INVITATION = Path("docs/HOST-INVITATION.md")
 
 
 @pytest.fixture(scope="module")
@@ -132,15 +131,3 @@ def test_the_tracker_carries_the_corrected_deadlines(tracker: dict) -> None:
         row for row in steps if "Confirm the EEMS preliminary" in row["Step"]
     )
     assert "2027-02-18" in deadline["Status"]
-
-
-def test_the_host_invitation_asks_for_a_standing_not_only_a_signature() -> None:
-    text = INVITATION.read_text()
-    letter = text.split("<!-- BEGIN HOST LETTER -->")[1]
-    letter = letter.split("<!-- END HOST LETTER -->")[0].strip()
-    assert len(letter) <= 7_000, len(letter)
-    assert "](" not in letter, "the letter is pasted as plain text"
-    assert "standing at your institution" in letter
-    assert "PAR-25-248" in letter
-    assert "Dr Bryant" in letter
-    assert "[HOST]" not in letter

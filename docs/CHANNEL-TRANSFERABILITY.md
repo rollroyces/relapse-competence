@@ -139,8 +139,9 @@ this relapsed SCLC tumour, and the channel that marked the state in NSCLC
 
 That is a negative result with a design consequence. If the plasma electrical
 assay keys on PIEZO1, its tumour-level sensitivity is limited by how many
-tumours express PIEZO1 at all — in the 40 tumours measured across the three
-datasets, one has neither channel. A plasma assay therefore needs a
+tumours express PIEZO1 at all — in the 39 libraries whose malignant
+compartment the artefacts score across the three datasets, one has neither
+channel. A plasma assay therefore needs a
 **tumour-expression gate** (the way EGFR or PD-L1 status gates a targeted
 therapy) or a multi-channel signature, rather than an assumption that the
 channel is universal.
@@ -195,3 +196,24 @@ python scripts/gse324849_state_expression.py
 
 GSE325242's matrices are 626 MB compressed and 2.7 GB uncompressed; the
 deposit is not usable for gene-level measurement, as §2 records.
+
+---
+
+## Corrections
+
+**12 December 2026.** §3.3 said "in the 40 tumours measured across the three
+datasets, one has neither channel". The 40 are the libraries of the two
+cohorts, and the artefacts score the malignant compartment of 38 of them; the
+two it does not score (GSM9043714, two malignant cells; GSM10173927, 1,134
+malignant cells and no state cells) carry no channel detection and are not
+counted as negative. Adding this dataset's single library gives the 39 scored
+libraries the corrected sentence names, and the one with neither channel is
+this dataset's (0 of 424 malignant cells for each channel, against 173 of
+1,449 for PIEZO1 and 130 of 1,449 for KCNN4 in its immune compartment).
+
+**13 December 2026.** The two immune-compartment counts above were given
+without their channels, so a reader assigned them in the order the sentence
+introduces the channels (PIEZO1, then KCNN4) — the reverse of the artefact,
+which records KCNN4 130 and PIEZO1 173
+(`results/gse324849/state_expression.json`, `cells.compartment_detection`).
+The counts are now attributed to their channels; the numbers are unchanged.

@@ -49,7 +49,7 @@ disclosure about the programme's reference assay is in
    | Field | Value |
    |---|---|
    | First Name / Last Name | `Royce` / `Lam` |
-   | Email | `roycelam@umich.edu` |
+   | Email | `[REQUESTER EMAIL]` |
    | Sign up for news and updates | unticked |
    | Affiliation | optional — see item 3 |
    | I am... | **Other** (he is not a clinician, a diagnostics provider, a research facility or an investor) |
@@ -185,7 +185,7 @@ I am not asking you to carry the work, to commit the company, or to tell your fu
 With thanks for reading this far.
 
 Royce Lam
-roycelam@umich.edu
+[REQUESTER EMAIL]
 <!-- END WHOLOMICS LETTER -->
 
 ---

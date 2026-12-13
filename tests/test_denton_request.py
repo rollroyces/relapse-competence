@@ -39,7 +39,7 @@ def test_the_letter_is_plain_text_and_complete(letter: str) -> None:
     assert "](" not in letter
     assert "[HOST]" not in letter
     assert letter.startswith("Dear Professor Denton,")
-    assert letter.rstrip().endswith("roycelam@umich.edu")
+    assert letter.rstrip().endswith("[REQUESTER EMAIL]")
     assert len(letter) <= 8_000, len(letter)
 
 
@@ -135,5 +135,4 @@ def test_the_recipient_is_the_chosen_one_and_the_alternative_is_on_record(
 ) -> None:
     flat = " ".join(doc.split())
     assert "Professor Brian Denton" in flat
-    assert "HOST-INVITATION.md" in flat
     assert "Why him and not Bryant" in flat

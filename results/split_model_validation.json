@@ -1,10 +1,16 @@
 {
   "metadata": {
     "mode": "simulated",
-    "generated_at": "2026-11-06T11:14:53.183292+00:00",
-    "git_commit": "2f9b8edeb20b548bd8e5eb60279fc3cca00446bf",
+    "generated_at": "2026-12-12T13:37:44.469719+00:00",
+    "git_commit": "b8108f7fd2867787f097075aa7dc220382904bfe",
+    "git_modified": [
+      "src/relapse_competence/report.py"
+    ],
     "package": "relapse_competence",
-    "python": "3.14.4"
+    "python": "3.14.4",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "command": "relapse-competence fidelity --patients 800 --outdir results"
   },
   "claim_scope": "Simulated. A detector fitted on the published model is applied, without refitting, to each fidelity model; the difference bounds the performance that the published model was hiding.",
   "config": {
@@ -31,6 +37,11 @@
     "baseline_volume_cv": 0.9,
     "n_electrical_loci": 50,
     "electrical_fold_change": 3.0,
+    "n_leukocyte_reference_loci": 0,
+    "leukocyte_channel_fraction": 0.0,
+    "attribution_rate": 0.0,
+    "informative_position_rate": 1.0,
+    "informative_positions_mean": 1.0,
     "state_fraction_resistant": 0.25,
     "state_fraction_resistant_sd": 0.12,
     "state_fraction_persistent": 0.1,

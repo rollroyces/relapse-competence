@@ -17,7 +17,6 @@ from pathlib import Path
 import pytest
 
 SHORTLIST = Path("docs/HOST-SHORTLIST.md")
-INVITATION = Path("docs/HOST-INVITATION.md")
 INQUIRY = Path("docs/plco-cdas-submission-package/07-scoping-inquiry.md")
 README = Path("README.md")
 ARTEFACT = Path("results/application_tracker/application_tracker.json")
@@ -74,8 +73,7 @@ def test_the_shortlist_claims_nothing_has_been_sent(shortlist: str) -> None:
     assert "not an approach" in shortlist
 
 
-def test_the_shortlist_is_linked_from_the_letter_and_the_readme(shortlist: str) -> None:
-    assert "HOST-SHORTLIST.md" in INVITATION.read_text()
+def test_the_shortlist_is_linked_from_the_readme(shortlist: str) -> None:
     assert "HOST-SHORTLIST.md" in README.read_text()
 
 
@@ -105,12 +103,6 @@ def test_the_chosen_host_is_identified_with_a_rank(shortlist: str) -> None:
 
 def test_the_choices_are_recorded_in_the_letters() -> None:
     """The decisions taken on 2026-11-13 have to be visible in the letters."""
-    host = INVITATION.read_text()
-    host_letter = host.split("<!-- BEGIN HOST LETTER -->")[1]
-    host_letter = host_letter.split("<!-- END HOST LETTER -->")[0]
-    assert "Dr Bryant" in host_letter
-    assert "I studied at Michigan" in host_letter
-
     tzl_doc = Path("docs/TAIZHOU-COLLABORATION-REQUEST.md").read_text()
     tzl = tzl_doc.split("<!-- BEGIN TAIZHOU LETTER -->")[1]
     tzl = tzl.split("<!-- END TAIZHOU LETTER -->")[0]
@@ -131,11 +123,6 @@ def test_the_shortlist_says_which_address_to_write_to(shortlist: str) -> None:
     # And the limit of the rule is stated, because a rule with no limit is
     # a guess dressed up as a finding.
     assert "delivery-tested without sending mail" in flat
-
-
-def test_the_letter_agrees_with_the_shortlist_about_the_address() -> None:
-    flat = " ".join(INVITATION.read_text().split())
-    assert "To: `bralex@med.umich.edu`" in flat
 
 
 def test_the_fact_table_records_the_same_address_rule() -> None:

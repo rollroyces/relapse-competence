@@ -119,7 +119,7 @@ table is [`D0-TARGET-WINDOW-AUDIT.md`](D0-TARGET-WINDOW-AUDIT.md) §4:
   cardiac liabilities are recorded. The state-resolved measurements say the
   *target* is there in the indication that matters: in EGFR-mutant NSCLC the
   persister population expresses KCNN4 2.97× more than the surrounding tumour,
-  in 25 of 25 patients (GSE299299), while in relapsed SCLC lung it does not
+  in 22 of the 23 computable libraries (GSE353299), while in relapsed SCLC lung it does not
   (GSE299684). So the difficulty is the window and the delivery route, not a
   missing target, and the SCLC-only reading must not be generalised.
 - **Piezo1 — still the most original, and now the strongest readout
@@ -176,7 +176,7 @@ are ordered by cost, and **no stage may begin before the previous one exits**.
 > relapse-competent state *is* electrically marked — PIEZO1 in 39% of state
 > cells against 6% of neighbouring tumour cells, robust to leaving out any
 > library and to how the state is called. In EGFR-mutant NSCLC the marking
-> is carried by **KCNN4** rather than PIEZO1 (2.97×, in 25 of 25 patients;
+> is carried by **KCNN4** rather than PIEZO1 (2.97×, in 22 of the 23 computable libraries;
 > [`GSE353299-STATE-EXPRESSION.md`](GSE353299-STATE-EXPRESSION.md)), so the
 > KCa3.1 arm is blocked on its window rather than on a missing target.
 
@@ -421,3 +421,13 @@ terminated)
 Piezo1 inhibitor × cancer = 13 records · KCa3.1/KCNN4/Kv1.3/senicapoc × lung
 = 67 records · electrical × DNA × relapse × lung = **1** record (PubMed), 0
 (Europe PMC).
+
+---
+
+## Corrections
+
+**12 December 2026.** Two statements were corrected against
+`results/gse353299/state_expression.json`: the accession at line 122 read
+"GSE299299" and is GSE353299, and "in 25 of 25 patients" (two places) now reads
+"in 22 of the 23 computable libraries". The 25 counts leave-one-library-out
+pooled ratios, not patients.

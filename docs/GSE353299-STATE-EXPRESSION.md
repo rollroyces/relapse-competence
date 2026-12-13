@@ -48,9 +48,10 @@ pooled, the osimertinib-progression group reads 0.491 because one library holds
 1,238 of that group's 1,304 KRT17+ cells. Pooling a heavy-tailed group and
 quoting the result is the mistake the SCLC analysis was caught for.
 
-87,628 cells passed QC; 10,718 were called malignant, with 42,096 T/NK cells,
-13,202 myeloid, 17,536 B/plasma, 8,965 fibroblasts and 3,121 endothelial — so
-the immune context needed for a state-to-immune comparison is present.
+97,626 cells passed QC; 10,718 were called malignant, with 42,096 T/NK cells,
+13,202 myeloid, 17,536 B/plasma, 8,965 fibroblasts, 3,121 endothelial and
+1,988 unassigned — so the immune context needed for a state-to-immune
+comparison is present.
 
 **The source of the state definition.** The paper is not yet indexed: the
 deposit is dated 2026-11-06 and PubMed and Europe PMC have no record, so the
@@ -105,12 +106,13 @@ KRT17+ against KRT17− malignant cells from the same biopsies:
 
 **KCa3.1 is the channel that marks the state in NSCLC lung.** Its detection
 ratio is 2.97, and it is the most robust result in the dataset: leaving out
-any one of the 25 patients moves the ratio only within **2.69–3.64**, the
-ratio exceeds 1 in **25 of 25** patients, the sign never flips, and the largest
-p-value is 3.6e-169.
+any one of the 25 libraries moves the ratio only within **2.69–3.64**, all 25
+leave-one-library-out ratios exceed 1, the per-library ratio exceeds 1 in
+**22 of the 23** libraries where it can be computed, and the largest p-value
+is 3.6e-169.
 
 **Piezo1's marking is real but weak.** Its ratio is 1.24 and it survives
-leave-one-patient-out (1.15–1.33, above 1 in 25 of 25, largest p 4.1e-4) — but
+leave-one-library-out (1.15–1.33, above 1 in all 25 omissions, largest p 4.1e-4) — but
 under the strictest state definition (top decile) the ratio falls to 1.06 and
 the result is not significant. In SCLC, PIEZO1's marking was large (6.91) and
 definition-insensitive. **The Piezo1 marking is a SCLC feature that is only
@@ -155,7 +157,9 @@ tumour"*, citing the SCLC lung detection ratios of 0.92, 0.00 and 0.37.
 
 **That conclusion was drawn from one disease and does not hold in the other.**
 In EGFR-mutant NSCLC lung, the state expresses KCNN4 2.97× more than the
-surrounding tumour, in 25 of 25 patients. The corrected statement is:
+surrounding tumour, in 22 of the 23 libraries where the per-library ratio can
+be computed and in all 25 leave-one-library-out ratios. The corrected
+statement is:
 
 > The state's KCa3.1 expression is disease-specific: absent in relapsed SCLC
 > lung, present in EGFR-mutant NSCLC lung. The KCa3.1 drug arm is therefore
@@ -212,9 +216,30 @@ matrices are not committed; every number in this document is in
 ---
 
 **Bottom line.** The electrical reading of a drug-tolerant persister
-population crosses into EGFR-mutant NSCLC — through KCa3.1, 2.97× and in 25 of
-25 patients — where it had failed in relapsed SCLC lung. Piezo1 crosses only
+population crosses into EGFR-mutant NSCLC — through KCa3.1, 2.97× and in 22 of
+the 23 computable libraries — where it had failed in relapsed SCLC lung. Piezo1
+crosses only
 weakly. The programme's conclusion about KCa3.1 has to be re-opened on the
 expression question and closed on the window question instead, and the
 persister population's own emergence with drug exposure is visible in the
 authors' data without any of this.
+
+---
+
+## Corrections
+
+**12 December 2026.** Four statements in this document were corrected against
+`results/gse353299/state_expression.json`; the earlier wording is in the
+repository's history.
+
+1. **The cell count.** The artefact records 97,626 quality-control-passed
+   cells; the compartment counts in this document summed to 95,638 because the
+   1,988 unassigned cells were not listed. The total and the breakdown now match
+   the artefact.
+2. **"25 of 25 patients" (three places).** The artefact's
+   `leave_one_sample_out.KCNN4.n_samples_with_ratio_above_one = 25` counts
+   leave-one-library-out pooled ratios, not patients. All 25 are above one
+   (2.69–3.64); the per-library detection ratio exceeds one in 22 of the 23
+   libraries where it can be computed, is zero in GSM10173930 (three state
+   cells) and is undefined in GSM10173927 (no state cells) and GSM10173936 (no
+   KCNN4 detected in non-state cells).

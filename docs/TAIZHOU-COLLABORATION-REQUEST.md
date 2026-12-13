@@ -148,7 +148,7 @@ What I am asking for. Not a commitment, and not a data-transfer agreement at thi
 With thanks for reading this far.
 
 Royce Lam
-roycelam@umich.edu
+[REQUESTER EMAIL]
 <!-- END TAIZHOU LETTER -->
 
 ---

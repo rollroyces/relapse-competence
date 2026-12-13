@@ -57,7 +57,7 @@ each needs a separate project proposal with the same project details.
 |---|---|---|---|---|
 | `[PI]` | `[PI]` | `[PI]` | Principal Investigator | full |
 | `[PI]` | `[PI]` | `[PI]` | Co-investigator | full |
-| Royce Lam | `roycelam@umich.edu` | `[PI]` | Analyst | data only, no export of participant-level data |
+| Royce Lam | `[REQUESTER EMAIL]` | `[PI]` | Analyst | data only, no export of participant-level data |
 
 The requester's own row is here because CDAS's list is of users **at the
 PI's institution**, and his institution is the PI's institution. It is the

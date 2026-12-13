@@ -15,7 +15,7 @@ Can that marking be read in blood, cheaply, in the pre-diagnosis window?
 
 | Quantity | Value | Where |
 |---|---|---|
-| KCa3.1 elevation in the state, EGFR-mutant lung adenocarcinoma | **2.97×** (KRT17+ drug-tolerant persisters vs the surrounding tumour), p = 1.5e-275 | GSE353299 — 25 libraries, 87,628 cells, state defined independently of the channel |
+| KCa3.1 elevation in the state, EGFR-mutant lung adenocarcinoma | **2.97×** (KRT17+ drug-tolerant persisters vs the surrounding tumour), p = 1.5e-275 | GSE353299 — 25 libraries, 97,626 cells, state defined independently of the channel |
 | The marking is carried within an individual patient's tumour | **20 of 23** EGFR-mutant NSCLC libraries with within-tumour KCa3.1 fold above 1 | GSE353299, per library |
 | Residual-disease libraries clearing the programme's own threshold | **7 of 7** | GSE353299 |
 | The same marking in relapsed small-cell lung cancer | **does not hold** — Piezo1 6.91× there, KCa3.1 not | GSE299684 |
@@ -106,3 +106,10 @@ to a company and not to a department.
 `docs/LOCALISATION-AUDIT.md`, `docs/PER-PATIENT-AUDIT.md`,
 `docs/GSE353299-STATE-EXPRESSION.md`, `docs/PLASMA-ASSAY-SPECIFICATION.md`,
 `docs/DATA-ACCESS-APPLICATIONS.md` §2.4.*
+
+---
+
+## Corrections
+
+**12 December 2026.** The cell count for GSE353299 read 87,628 and is 97,626,
+the value in `results/gse353299/state_expression.json`.

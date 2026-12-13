@@ -36,7 +36,7 @@ are as given in the proposal:
 |---|---|---|
 | `[PI]` | `[PI]` | Principal Investigator |
 | `[PI]` | `[PI]` | Co-investigator |
-| Royce Lam | `roycelam@umich.edu` | Analyst |
+| Royce Lam | `[REQUESTER EMAIL]` | Analyst |
 
 
 The institution confirms that the Principal Investigator is a permanent

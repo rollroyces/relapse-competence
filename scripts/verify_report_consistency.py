@@ -1144,28 +1144,28 @@ def main(argv: list[str] | None = None) -> int:
                 gene = cells[0].strip("`* ")
                 record = nsclc_genes.get(gene)
                 chk(
-                    f"the GSE299299 channel row for {gene} is an audited channel",
+                    f"the GSE353299 channel row for {gene} is an audited channel",
                     record is not None,
                     gene,
                 )
                 if record is None:
                     continue
                 chk(
-                    f"the GSE299299 detection ratio for {gene} matches the artefact",
+                    f"the GSE353299 detection ratio for {gene} matches the artefact",
                     _close_rounded(
                         _num(cells[4]), record["detection_ratio_vs_yap1negative"]
                     ),
                     f"report={cells[4]} artefact={record['detection_ratio_vs_yap1negative']}",
                 )
                 chk(
-                    f"the GSE299299 state detection for {gene} matches the artefact",
+                    f"the GSE353299 state detection for {gene} matches the artefact",
                     _close_rounded(
                         _num(cells[1]), record["detection_yap1_positive"], 3
                     ),
                     f"report={cells[1]} artefact={record['detection_yap1_positive']}",
                 )
             chk(
-                "the GSE299299 table covers every audited channel",
+                "the GSE353299 table covers every audited channel",
                 {c.strip().strip("`* ") for c in (r[0] for r in nsclc_table[1:])}
                 == set(nsclc_genes),
             )
@@ -1186,19 +1186,19 @@ def main(argv: list[str] | None = None) -> int:
                 key = match.group(1) if match else cells[0].strip("`* ").lower()
                 record = by_timepoint.get(key)
                 chk(
-                    f"the GSE299299 timepoint row '{key}' is an audited timepoint",
+                    f"the GSE353299 timepoint row '{key}' is an audited timepoint",
                     record is not None,
                     key,
                 )
                 if record is None:
                     continue
                 chk(
-                    f"the GSE299299 library count for '{key}' matches the artefact",
+                    f"the GSE353299 library count for '{key}' matches the artefact",
                     int(cells[1]) == record["n_libraries"],
                     f"report={cells[1]} artefact={record['n_libraries']}",
                 )
                 chk(
-                    f"the GSE299299 malignant count for '{key}' matches the artefact",
+                    f"the GSE353299 malignant count for '{key}' matches the artefact",
                     int(cells[2].replace(",", "")) == record["n_malignant"],
                     f"report={cells[2]} artefact={record['n_malignant']}",
                 )
@@ -1211,14 +1211,14 @@ def main(argv: list[str] | None = None) -> int:
                 if fractions:
                     median = fractions[len(fractions) // 2]
                     chk(
-                        f"the GSE299299 state fraction for '{key}' matches the artefact",
+                        f"the GSE353299 state fraction for '{key}' matches the artefact",
                         f"{median:.3f}" in cells[3],
                         f"report={cells[3]} artefact={median:.3f}",
                     )
 
         # The cross-disease table must be traceable to both artefacts.
         comparison = parse_markdown_table(nsclc_doc, "| NSCLC, KRT17+ state")
-        chk("the GSE299299 report carries a cross-disease table", len(comparison) > 1)
+        chk("the GSE353299 report carries a cross-disease table", len(comparison) > 1)
         sclc_artefact_path = Path("results/gse299684/state_expression.json")
         if len(comparison) > 1 and sclc_artefact_path.exists():
             sclc = json.loads(sclc_artefact_path.read_text())
@@ -1257,16 +1257,16 @@ def main(argv: list[str] | None = None) -> int:
         loso = nsclc.get("leave_one_sample_out") or {}
         kcnn4 = loso.get("KCNN4") or {}
         chk(
-            "the GSE299299 KCa3.1 result holds in every patient",
+            "all 25 GSE353299 leave-one-library-out KCa3.1 ratios are above one",
             kcnn4.get("n_samples_with_ratio_above_one") == len(nsclc["per_sample"]),
             str(kcnn4.get("n_samples_with_ratio_above_one")),
         )
         chk(
-            "the GSE299299 KCa3.1 leave-one-out sign is stable",
+            "the GSE353299 KCa3.1 leave-one-out sign is stable",
             kcnn4.get("sign_is_stable") is True,
         )
         chk(
-            "the GSE299299 report names the dataset and the correction",
+            "the GSE353299 report names the dataset and the correction",
             "GSE353299" in nsclc_doc and "42019833" not in nsclc_doc,
         )
 
@@ -1800,11 +1800,6 @@ def main(argv: list[str] | None = None) -> int:
             chk(
                 "the perturbation question does not claim the channel is a passenger",
                 "does not claim the channel is a passenger" in pq,
-            )
-            chk(
-                "the host invitation points at the laboratory invitation",
-                "LABORATORY-INVITATION.md"
-                in Path("docs/HOST-INVITATION.md").read_text(),
             )
 
         # The copy-number audit: the broad routes are excluded, and the
@@ -3391,7 +3386,7 @@ def main(argv: list[str] | None = None) -> int:
                 "Brian Denton" in sl and "PLCO-2057" in sl,
             )
             # The host has two published addresses, and a letter needs one.
-            # The record has to say which, and the letter has to agree.
+            # The record has to say which.
             chk(
                 "the host shortlist says which of the two addresses to write "
                 "to",
@@ -3404,14 +3399,6 @@ def main(argv: list[str] | None = None) -> int:
                 "Hold `bralex@umich.edu` back" in sl
                 and "ten business days" in sl
                 and "delivery-tested without sending mail" in sl,
-            )
-            invitation_flat = " ".join(
-                Path("docs/HOST-INVITATION.md").read_text().split()
-            )
-            chk(
-                "the host letter names the address it is to be written to",
-                "To: `bralex@med.umich.edu`" in invitation_flat
-                and "bralex@umich.edu" in invitation_flat,
             )
             chk(
                 "the fact table records the same address rule",
@@ -3647,96 +3634,14 @@ def main(argv: list[str] | None = None) -> int:
             "Investigative Team" in flat and "recuse" in flat,
         )
 
-        # The host invitation is outbound correspondence rather than a
-        # submission document, so it is checked here instead of in the
-        # package checker. It has to say what it is, and the figures it
-        # quotes have to be this repository's own.
+        # The host invitation was outbound correspondence rather than a
+        # submission document. It was removed from the working tree on
+        # 2026-12-13, so the gate now checks that it stays out.
         host_invitation = Path("docs/HOST-INVITATION.md")
-        chk("the host invitation document exists", host_invitation.exists())
-        if host_invitation.exists():
-            invitation = host_invitation.read_text()
-            chk(
-                "the host invitation is marked as a draft, not sent",
-                "draft, not sent" in invitation,
-            )
-            begin = "<!-- BEGIN HOST LETTER -->"
-            end = "<!-- END HOST LETTER -->"
-            chk(
-                "the host invitation delimits the letter",
-                begin in invitation and end in invitation,
-            )
-            if begin in invitation and end in invitation:
-                letter = invitation.split(begin)[1].split(end)[0].strip()
-                chk("the host invitation is plain text", "**" not in letter)
-                chk(
-                    "the host invitation carries no unfilled placeholder",
-                    letter.count("[HOST]") == 0,
-                    str(letter.count("[HOST]")),
-                )
-                chk(
-                    "the host invitation names the chosen host",
-                    "Dr Bryant" in letter,
-                )
-                chk(
-                    "the host invitation settles the standing question",
-                    "what standing at your institution would let me reach the "
-                    "data myself" in letter,
-                )
-                chk(
-                    "the host invitation says an assistant professor qualifies",
-                    "The instructions allow an assistant professor" in letter,
-                )
-                # The letter must name the mechanism rather than ask an open
-                # question about it: a professor asked to invent a standing
-                # will not invent one.
-                for phrase in (
-                    "601.42",
-                    "Covered Visitors",
-                    '"a U-M alum"',
-                    "who do not hold a U-M appointment",
-                    "Sponsor System",
-                    "uniqname with a UMID",
-                    "would you and your department sponsor me",
-                    "two years at a time, renewable",
-                ):
-                    chk(
-                        f"the host invitation names {phrase!r}",
-                        phrase in letter,
-                    )
-                chk(
-                    "the host invitation says the arrangement is not "
-                    "employment",
-                    "it is not employment" in letter,
-                )
-                chk(
-                    "the host invitation says the attachments carry the "
-                    "policy references",
-                    "I have attached the policy references" in letter,
-                )
-                chk(
-                    "the host invitation is short enough to read",
-                    len(letter) <= 7_000,
-                    str(len(letter)),
-                )
-                # The letter has to tell the recipient what they would be
-                # taking on, and has to be honest about the requester's
-                # standing, or it wastes the one thing a professor gives a
-                # stranger: their attention.
-                for phrase in (
-                    "Principal Investigator",
-                    "Register on CDAS",
-                    "submit the proposal",
-                    "renewal",
-                    "close-out",
-                    "DocuSign",
-                    "18 February",
-                    "one to four weeks",
-                    "I hold no current institutional appointment",
-                ):
-                    chk(
-                        f"the host invitation tells the PI about {phrase!r}",
-                        phrase in letter,
-                    )
+        chk(
+            "the host letter is not in the working tree",
+            not host_invitation.exists(),
+        )
 
         # The Taizhou collaboration request is outbound correspondence to a
         # different institution, so it is checked here too. Its numbers have
@@ -3899,27 +3804,8 @@ def main(argv: list[str] | None = None) -> int:
                     "the roadmap links the Taizhou collaboration request",
                     "TAIZHOU-COLLABORATION-REQUEST.md" in roadmap_text,
                 )
-                for figure in ("2.97", "20 of 23", "7 of 7", "155,000"):
-                    chk(
-                        f"the host invitation quotes the repository's figure "
-                        f"{figure!r}",
-                        figure in letter,
-                    )
-                chk(
-                    "the host invitation asks for a standing at the "
-                    "institution, not only a signature",
-                    "standing at your institution" in letter,
-                )
-                chk(
-                    "the host invitation names the funded route",
-                    "PAR-25-248" in letter,
-                )
-                chk(
-                    "the host invitation is plain text with no markdown link",
-                    "](" not in letter,
-                )
-                # The shortlist is the pool the letter could be sent to, and
-                # it is built from CDAS's own published approvals, so the
+                # The shortlist is the pool a host letter could be sent to,
+                # and it is built from CDAS's own published approvals, so the
                 # names in it have to be the names CDAS publishes.
                 shortlist_path = Path("docs/HOST-SHORTLIST.md")
                 chk("the host shortlist exists", shortlist_path.exists())
@@ -3985,10 +3871,6 @@ def main(argv: list[str] | None = None) -> int:
                     chk(
                         "the shortlist corrects the filter claim",
                         "A correction to the record" in shortlist_flat,
-                    )
-                    chk(
-                        "the host invitation points at the shortlist",
-                        "HOST-SHORTLIST.md" in invitation,
                     )
                     chk(
                         "the README links the host shortlist",
@@ -4881,25 +4763,14 @@ def main(argv: list[str] | None = None) -> int:
                 f"the assay specification carries the stop rule {rule}",
                 f"**{rule}**" in spec_text,
             )
-        # The scoping inquiry has to ask the three questions the
-        # specification makes decisive, and stay inside the form's limit.
+        # The scoping inquiry's message texts are held outside this
+        # repository, so what the gate checks is the record of them: the
+        # lengths, the digests and the sending record.
         inquiry_path = Path(
             "docs/plco-cdas-submission-package/07-scoping-inquiry.md"
         )
         if inquiry_path.exists():
             inquiry = inquiry_path.read_text()
-            for phrase in (
-                "How many participants were diagnosed with lung cancer",
-                "How many have primary tumour tissue archived",
-                "whole-exome sequencing",
-                "whole-genome sequencing",
-                "germline DNA sample",
-                "more than one screening visit",
-            ):
-                chk(
-                    f"the scoping inquiry asks {phrase!r}",
-                    phrase in inquiry,
-                )
             chk(
                 "the scoping inquiry drafts message F and says it is not sent",
                 "Message F" in inquiry and "drafted, not sent" in inquiry,
@@ -4919,29 +4790,33 @@ def main(argv: list[str] | None = None) -> int:
             if begin_f in inquiry and end_f in inquiry:
                 body_f = inquiry.split(begin_f)[1].split(end_f)[0].strip()
                 chk(
-                    "message F is inside the form's 10,000-character limit",
-                    len(body_f) <= 10_000,
-                    str(len(body_f)),
+                    "message F's note says the text is not in this repository",
+                    "not reproduced in this repository" in body_f,
                 )
-                chk("message F is plain text", "**" not in body_f)
+                note_f = re.search(r"Length ([\d,]+) characters", body_f)
                 chk(
-                    "message F has no unfilled field",
-                    "[TO FILL:" not in body_f,
+                    "message F's note states the length of the message",
+                    note_f is not None,
+                    body_f,
                 )
+                f_digests = re.findall(r"\b[0-9a-f]{64}\b", body_f)
                 chk(
-                    "message F commits to no application",
-                    "I am not filing either application yet" in body_f,
+                    "message F's note states the message digest, and only one",
+                    len(f_digests) == 1,
+                    f"{len(f_digests)} digests found",
                 )
                 stated = re.search(
                     r"\*\*Characters:\*\*\s*([\d,]+)", inquiry
                 )
                 chk(
                     "the record states message F's length, and it is the "
-                    "length of the message",
+                    "length the note records",
                     stated is not None
-                    and stated.group(1).replace(",", "") == str(len(body_f)),
+                    and note_f is not None
+                    and stated.group(1).replace(",", "")
+                    == note_f.group(1).replace(",", ""),
                     f"stated {stated.group(1) if stated else 'nothing'}, "
-                    f"actual {len(body_f)}",
+                    f"note {note_f.group(1) if note_f else 'nothing'}",
                 )
             begin_g = "<!-- BEGIN MESSAGE G -->"
             end_g = "<!-- END MESSAGE G -->"
@@ -4952,14 +4827,14 @@ def main(argv: list[str] | None = None) -> int:
             if begin_g in inquiry and end_g in inquiry:
                 body_g = inquiry.split(begin_g)[1].split(end_g)[0].strip()
                 chk(
-                    "message G is inside the form's 10,000-character limit",
-                    len(body_g) <= 10_000,
-                    str(len(body_g)),
+                    "message G's note says the text is not in this repository",
+                    "not reproduced in this repository" in body_g,
                 )
-                chk("message G is plain text", "**" not in body_g)
+                note_g = re.search(r"Length ([\d,]+) characters", body_g)
                 chk(
-                    "message G has no unfilled field",
-                    "[TO FILL:" not in body_g,
+                    "message G's note states the length of the message",
+                    note_g is not None,
+                    body_g,
                 )
                 g_section = _section(inquiry, "## 11. Message G")
                 stated_g = re.search(
@@ -4967,33 +4842,13 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 chk(
                     "the record states message G's length, and it is the "
-                    "length of the message",
+                    "length the note records",
                     stated_g is not None
-                    and stated_g.group(1).replace(",", "") == str(len(body_g)),
+                    and note_g is not None
+                    and stated_g.group(1).replace(",", "")
+                    == note_g.group(1).replace(",", ""),
                     f"stated {stated_g.group(1) if stated_g else 'nothing'}, "
-                    f"actual {len(body_g)}",
-                )
-                # Message G must put the specific arrangement to CDAS, so
-                # that the answer can be yes or no. And it must not imply
-                # that CDAS has already accepted it.
-                for phrase in (
-                    "approved-users list",
-                    "current appointment",
-                    "601.42",
-                    "Covered Visitors",
-                    "sponsored affiliation",
-                    "creates no HR appointment",
-                    "Would a researcher holding a sponsored affiliation",
-                ):
-                    chk(
-                        f"message G puts {phrase!r} to CDAS",
-                        phrase in body_g,
-                    )
-                chk(
-                    "message G does not claim CDAS has accepted the "
-                    "arrangement",
-                    "you have confirmed" not in body_g
-                    and "you have already accepted" not in body_g,
+                    f"note {note_g.group(1) if note_g else 'nothing'}",
                 )
                 chk(
                     "the scoping inquiry records that message G names the "
@@ -5003,11 +4858,12 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 # The text that was on the live form is recorded by its
                 # digest, so the record cannot drift away from the message
-                # that was actually verified. The comparison is made on
-                # whitespace-flattened text on purpose: a phrase that
-                # straddles a line break in the document is still the
-                # phrase, and a gate that cannot see it is a gate that
-                # fails silently.
+                # that was actually verified. The text itself is held outside
+                # this repository, so the digest is what the record keeps.
+                # The search is made on whitespace-flattened text on purpose:
+                # a digest that straddles a line break in the document is
+                # still the digest, and a gate that cannot see it is a gate
+                # that fails silently.
                 g_flat = " ".join(g_section.split())
                 digests = re.findall(r"\b[0-9a-f]{64}\b", g_flat)
                 chk(
@@ -5016,12 +4872,11 @@ def main(argv: list[str] | None = None) -> int:
                     f"{len(digests)} digests found",
                 )
                 if len(digests) == 1:
-                    actual_g = hashlib.sha256(body_g.encode("utf-8")).hexdigest()
                     chk(
-                        "the recorded digest is the digest of the message "
-                        "that was verified",
-                        actual_g == digests[0],
-                        f"recorded {digests[0][:12]}, actual {actual_g[:12]}",
+                        "the digest the record states is the one in message "
+                        "G's note",
+                        digests[0] in body_g,
+                        f"recorded {digests[0][:12]}",
                     )
                 # The record has to say whether the message has gone, and
                 # say it once: so that the repository can neither claim a
@@ -5074,14 +4929,22 @@ def main(argv: list[str] | None = None) -> int:
                 if begin_h in inquiry and end_h in inquiry:
                     body_h = inquiry.split(begin_h)[1].split(end_h)[0].strip()
                     chk(
-                        "message H is inside the form's 10,000-character limit",
-                        len(body_h) <= 10_000,
-                        str(len(body_h)),
+                        "message H's note says the text is not in this "
+                        "repository",
+                        "not reproduced in this repository" in body_h,
                     )
-                    chk("message H is plain text", "**" not in body_h)
+                    note_h = re.search(r"Length ([\d,]+) characters", body_h)
                     chk(
-                        "message H has no unfilled field",
-                        "[TO FILL:" not in body_h,
+                        "message H's note states the length of the message",
+                        note_h is not None,
+                        body_h,
+                    )
+                    h_digests = re.findall(r"\b[0-9a-f]{64}\b", body_h)
+                    chk(
+                        "message H's note states the message digest, and only "
+                        "one",
+                        len(h_digests) == 1,
+                        f"{len(h_digests)} digests found",
                     )
                     h_section = _section(inquiry, "## 12. Message H")
                     stated_h = re.search(
@@ -5089,43 +4952,20 @@ def main(argv: list[str] | None = None) -> int:
                     )
                     chk(
                         "the record states message H's length, and it is the "
-                        "length of the message",
+                        "length the note records",
                         stated_h is not None
-                        and stated_h.group(1).replace(",", "") == str(len(body_h)),
+                        and note_h is not None
+                        and stated_h.group(1).replace(",", "")
+                        == note_h.group(1).replace(",", ""),
                         f"stated {stated_h.group(1) if stated_h else 'nothing'}, "
-                        f"actual {len(body_h)}",
+                        f"note {note_h.group(1) if note_h else 'nothing'}",
                     )
-                    for phrase in (
-                        "NLST-43",
-                        "Deborah Goldwasser",
-                        "Statistical Consultant",
-                        "a personal address at gmail.com",
-                        "must complete all the required registrations as though "
-                        "they are an organization",
-                        "approved-users list",
-                        "a permanent employee of your institution",
-                    ):
-                        chk(
-                            f"message H puts {phrase!r} to CDAS",
-                            phrase in body_h,
-                        )
                     # The address itself is recorded in the section, not in
                     # the message: the record needs it, and the message
                     # does not need to republish somebody else's.
                     chk(
                         "the record states the address on the NLST-43 record",
                         "deborah.l.goldwasser@gmail.com" in h_section,
-                    )
-                    chk(
-                        "message H does not claim CDAS has accepted the "
-                        "arrangement",
-                        "you have confirmed" not in body_h
-                        and "you have already accepted" not in body_h,
-                    )
-                    chk(
-                        "message H does not ask CDAS to change the rules it "
-                        "has already given",
-                        "I am not asking you to change any of them" in body_h,
                     )
                 # The three drafts that have not been sent have to say so.
                 h_flat = " ".join(inquiry.split())
@@ -5163,63 +5003,36 @@ def main(argv: list[str] | None = None) -> int:
                             .strip()
                         )
                         chk(
-                            "the dbGaP message is inside the 10,000-character "
-                            "limit",
-                            len(body_gap) <= 10_000,
-                            str(len(body_gap)),
+                            "the dbGaP note says the text is not in this "
+                            "repository",
+                            "not reproduced in this repository" in body_gap,
+                        )
+                        note_gap = re.search(
+                            r"Length ([\d,]+) characters", body_gap
                         )
                         chk(
-                            "the dbGaP message is plain text",
-                            "**" not in body_gap,
-                        )
-                        chk(
-                            "the dbGaP message has no unfilled field",
-                            "[TO FILL:" not in body_gap,
+                            "the dbGaP note states the length of the message",
+                            note_gap is not None,
+                            body_gap,
                         )
                         stated_gap = re.search(
                             r"Plain text, ([\d,]+) characters", dg
                         )
                         chk(
                             "the dbGaP record states the message length, and "
-                            "it is the length of the message",
+                            "it is the length the note records",
                             stated_gap is not None
+                            and note_gap is not None
                             and stated_gap.group(1).replace(",", "")
-                            == str(len(body_gap)),
+                            == note_gap.group(1).replace(",", ""),
                             f"stated "
                             f"{stated_gap.group(1) if stated_gap else 'nothing'}, "
-                            f"actual {len(body_gap)}",
-                        )
-                        for phrase in (
-                            "Extramural Investigators must be permanent "
-                            "employees of their institution",
-                            "PI has identified him/herself as the signing "
-                            "official or the IT director for the project",
-                            "the signing official's and IT director's emails "
-                            "must be from their organization",
-                            "institutional authority to legally bind the "
-                            "institution",
-                            "phs001286.v5.p2",
-                            "must complete all the required registrations as "
-                            "though they are an organization",
-                        ):
-                            chk(
-                                f"the dbGaP message puts {phrase!r} to dbGaP",
-                                phrase in body_gap,
-                            )
-                        chk(
-                            "the dbGaP message says that a no is a complete "
-                            "answer",
-                            "that is a complete answer and it settles the "
-                            "question for me" in body_gap,
-                        )
-                        chk(
-                            "the dbGaP message does not ask for an exception",
-                            "I am not asking for an exception to any rule"
-                            in body_gap,
+                            f"note {note_gap.group(1) if note_gap else 'nothing'}",
                         )
                         # The text that was on the live form is recorded by
                         # its digest, so the record cannot drift away from
-                        # the message that was actually verified.
+                        # the message that was actually verified. The text
+                        # itself is held outside this repository.
                         gap_digests = re.findall(r"\b[0-9a-f]{64}\b", dg)
                         chk(
                             "the dbGaP record states the message digest, and "
@@ -5228,15 +5041,11 @@ def main(argv: list[str] | None = None) -> int:
                             f"{len(gap_digests)} digests found",
                         )
                         if len(gap_digests) == 1:
-                            actual_gap = hashlib.sha256(
-                                body_gap.encode("utf-8")
-                            ).hexdigest()
                             chk(
-                                "the recorded dbGaP digest is the digest of "
-                                "the message that was verified",
-                                actual_gap == gap_digests[0],
-                                f"recorded {gap_digests[0][:12]}, "
-                                f"actual {actual_gap[:12]}",
+                                "the digest the record states is the one in "
+                                "the dbGaP note",
+                                gap_digests[0] in body_gap,
+                                f"recorded {gap_digests[0][:12]}",
                             )
                         # And the record has to say whether the message has
                         # gone, once and only once.
@@ -5308,22 +5117,28 @@ def main(argv: list[str] | None = None) -> int:
                 begin = f"<!-- BEGIN MESSAGE {tag} -->"
                 end = f"<!-- END MESSAGE {tag} -->"
                 if begin not in inquiry or end not in inquiry:
-                    chk(False, f"the scoping inquiry does not delimit message {tag}")
+                    chk(
+                        f"the scoping inquiry does not delimit message {tag}",
+                        False,
+                    )
                     continue
                 body = inquiry.split(begin)[1].split(end)[0].strip()
                 chk(
-                    f"scoping inquiry message {tag} is inside the form's "
-                    "10,000-character limit",
-                    len(body) <= 10_000,
-                    str(len(body)),
+                    f"message {tag}'s note says the text is not in this "
+                    "repository",
+                    "not reproduced in this repository" in body,
                 )
                 chk(
-                    f"scoping inquiry message {tag} is plain text",
-                    "**" not in body,
+                    f"message {tag}'s note states the length of the message",
+                    re.search(r"Length ([\d,]+) characters", body) is not None,
+                    body,
                 )
+                tag_digests = re.findall(r"\b[0-9a-f]{64}\b", body)
                 chk(
-                    f"scoping inquiry message {tag} has no unfilled field",
-                    "[TO FILL:" not in body,
+                    f"message {tag}'s note states the message digest, and "
+                    "only one",
+                    len(tag_digests) == 1,
+                    f"{len(tag_digests)} digests found",
                 )
 
             # The reply is part of the record. What CDAS said, who said it
@@ -5388,8 +5203,9 @@ def main(argv: list[str] | None = None) -> int:
             )
 
             # The sending record has to bind the counts it quotes to the
-            # text that was actually submitted, so that the record cannot
-            # drift away from the messages.
+            # length the note records for the text that was actually
+            # submitted, so that the record cannot drift away from the
+            # messages. The text itself is held outside this repository.
             topics = {
                 "A": "Data Access/Availability",
                 "B": "Biospecimen Availability",
@@ -5400,9 +5216,13 @@ def main(argv: list[str] | None = None) -> int:
                 begin = f"<!-- BEGIN MESSAGE {tag} -->"
                 end = f"<!-- END MESSAGE {tag} -->"
                 if begin not in inquiry or end not in inquiry:
-                    chk(False, f"the scoping inquiry does not delimit message {tag}")
+                    chk(
+                        f"the scoping inquiry does not delimit message {tag}",
+                        False,
+                    )
                     continue
                 body = inquiry.split(begin)[1].split(end)[0].strip()
+                note = re.search(r"Length ([\d,]+) characters", body)
                 rows = [
                     line.strip()
                     for line in inquiry.splitlines()
@@ -5410,8 +5230,8 @@ def main(argv: list[str] | None = None) -> int:
                 ]
                 if not rows:
                     chk(
-                        False,
                         f"the scoping inquiry records the sending of message {tag}",
+                        False,
                     )
                     continue
                 cells = [c.strip() for c in rows[0].strip("|").split("|")]
@@ -5427,10 +5247,13 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 chk(
                     f"the sending record for message {tag} quotes the length of "
-                    "the message that was sent",
-                    len(cells) == 5 and cells[3] == str(len(body)),
+                    "the message that was sent, and it is the length the note "
+                    "records",
+                    len(cells) == 5
+                    and note is not None
+                    and cells[3] == note.group(1).replace(",", ""),
                     f"recorded {cells[3] if len(cells) > 3 else ''}, "
-                    f"actual {len(body)}",
+                    f"note {note.group(1) if note else 'nothing'}",
                 )
                 # The date has to parse, and it has to fall in the window
                 # the enquiries were sent in: the first three went on
@@ -5962,13 +5785,12 @@ def main(argv: list[str] | None = None) -> int:
                     f"{limit!r}",
                     limit in cflat,
                 )
-        # Each of the four letters now asks to be named on the application,
+        # Each of the remaining letters asks to be named on the application,
         # and each still says it is not asking for authorship. The two have
         # to stay together or the ask becomes dishonest.
         for name, path in (
             ("the Denton letter", "docs/DENTON-COLLABORATION-REQUEST.md"),
             ("the Wholomics letter", "docs/WHOLOMICS-PARTNERSHIP-ENQUIRY.md"),
-            ("the host letter", "docs/HOST-INVITATION.md"),
         ):
             lp = Path(path)
             if not lp.exists():
@@ -5990,7 +5812,6 @@ def main(argv: list[str] | None = None) -> int:
         for name, path in (
             ("the Denton letter", "docs/DENTON-COLLABORATION-REQUEST.md"),
             ("the Wholomics letter", "docs/WHOLOMICS-PARTNERSHIP-ENQUIRY.md"),
-            ("the host letter", "docs/HOST-INVITATION.md"),
             ("the Taizhou letter", "docs/TAIZHOU-COLLABORATION-REQUEST.md"),
         ):
             lp2 = Path(path)
@@ -6161,8 +5982,8 @@ def main(argv: list[str] | None = None) -> int:
             if requester_rows:
                 row = requester_rows[0]
                 chk(
-                    f"{pkg} gives the requester his own e-mail address",
-                    "roycelam@umich.edu" in row,
+                    f"{pkg} carries the requester's e-mail as a placeholder",
+                    "[REQUESTER EMAIL]" in row,
                     row,
                 )
                 chk(
@@ -6188,12 +6009,12 @@ def main(argv: list[str] | None = None) -> int:
             pi_rows = [
                 line.strip() for line in raw_lines
                 if line.strip().startswith("|")
-                and "roycelam@umich.edu" in line
+                and "[REQUESTER EMAIL]" in line
                 and [c.strip() for c in line.strip("|").split("|")][0]
                 == "`[PI]`"
             ]
             chk(
-                f"{pkg} does not put the requester's address in the PI's row",
+                f"{pkg} does not put the requester's e-mail in the PI's row",
                 not pi_rows,
                 str(pi_rows),
             )
@@ -6332,6 +6153,55 @@ def main(argv: list[str] | None = None) -> int:
 
     # --- source errors must be surfaced ---
     chk("audit log records zero source errors", log.get("errors") == [], str(log.get("errors")))
+
+    # The requester's institutional address was replaced by a placeholder on
+    # 2026-12-13, so the gate now checks that it stays out of the tree. The
+    # address itself is not written here: the check hashes every e-mail-shaped
+    # token it finds and compares the digest with the one below, so this file
+    # does not carry the address it is looking for. The local copy under data/
+    # is deliberately outside the scan because that is where the text of the
+    # messages is held.
+    address_digest = (
+        "58e51e2daa8f28a66f9088ff4f3f8f11a7428a127f6b6b71315834f9cf00e81e"
+    )
+    email_shape = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+    def _carries_address(text: str) -> bool:
+        return any(
+            hashlib.sha256(token.lower().encode("utf-8")).hexdigest()
+            == address_digest
+            for token in email_shape.findall(text)
+        )
+
+    address_carriers: list[str] = []
+    for scan_root in ("docs", "results", "scripts", "src", "tests"):
+        root_path = Path(scan_root)
+        if not root_path.is_dir():
+            continue
+        for scan_path in sorted(root_path.rglob("*")):
+            if not scan_path.is_file() or "__pycache__" in scan_path.parts:
+                continue
+            try:
+                scan_text = scan_path.read_text(encoding="utf-8", errors="ignore")
+            except OSError:
+                continue
+            if _carries_address(scan_text):
+                address_carriers.append(str(scan_path))
+    readme_path = Path("README.md")
+    if readme_path.is_file():
+        try:
+            if _carries_address(
+                readme_path.read_text(encoding="utf-8", errors="ignore")
+            ):
+                address_carriers.append("README.md")
+        except OSError:
+            pass
+    chk(
+        "the requester's address appears nowhere in docs/, results/, scripts/, "
+        "src/, tests/ or README.md",
+        not address_carriers,
+        ", ".join(address_carriers),
+    )
 
     failed = [c for c in checks if not c[1]]
     for name, ok, detail in checks:

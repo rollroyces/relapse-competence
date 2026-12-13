@@ -46,9 +46,8 @@ position is in [`DATA-ACCESS-APPLICATIONS.md`](DATA-ACCESS-APPLICATIONS.md)
    itself holds against an approved project.
 
 2. **Why him and not Bryant.** Both are approved PLCO investigators at
-   Michigan, and the letter to Bryant is drafted and not sent
-   ([`HOST-INVITATION.md`](HOST-INVITATION.md)). Denton is the better
-   subject match: his PLCO project is about combining biomarkers into
+   Michigan, and the letter to Bryant is drafted and not sent. Denton is the
+   better subject match: his PLCO project is about combining biomarkers into
    composite tests and balancing diagnostic benefit against the cost of
    testing, which is the programme's question. Bryant's project is prostate
    screening microsimulation, which is not. **The reasoning, the fallback
@@ -140,7 +139,7 @@ The full protocol, the analysis plan and the stop rules are written down in adva
 With thanks for reading this far.
 
 Royce Lam
-roycelam@umich.edu
+[REQUESTER EMAIL]
 <!-- END DENTON LETTER -->
 
 ---

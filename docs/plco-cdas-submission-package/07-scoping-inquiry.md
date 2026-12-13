@@ -19,7 +19,7 @@ questions are split by topic below.
 
 ## 0. The sending record
 
-Both messages were submitted on **2026-11-11**, from `roycelam@umich.edu`,
+Both messages were submitted on **2026-11-11**, from `[REQUESTER EMAIL]`,
 through the form in the page body. Each submission came back with the banner
 *"Your message was sent successfully. We will respond to your inquiry as
 soon as possible."*
@@ -44,13 +44,21 @@ were all queued for the same morning. D was sent at 20:11 US Eastern and is
 queued for the next one. The form forwards each message by Topic, so D went
 to the EEMS programme desk rather than to whoever answers A or C.
 
-The character counts are the lengths of the two message blocks below, and
-`scripts/verify_report_consistency.py` checks them against those blocks, so
-this table cannot drift away from the text that was actually sent.
+The character counts are the lengths of the messages that were sent. The
+texts themselves are not reproduced in this repository: each message's
+length and SHA-256 digest are recorded in the note between its markers, and
+`scripts/verify_report_consistency.py` checks this table against those
+recorded lengths.
+
+**The message texts were moved out of this repository on 2026-12-13.** They
+are held in a local copy outside the repository's tracked files
+(`data/_local_only/messages/`); what stays here is each message's length,
+its digest, and the record of when it was sent. The replies CDAS sent are
+still quoted in full below.
 
 **There is no inquiry number, and none is recorded here.** The contact form
 issues no reference: the only thing it returns is the banner quoted above,
-and the reply arrives by e-mail at `roycelam@umich.edu`. If CDAS quotes a
+and the reply arrives by e-mail at `[REQUESTER EMAIL]`. If CDAS quotes a
 reference in the reply, that belongs with the reply, not here.
 
 **Three more messages are drafted, and none of them has been sent.** Message
@@ -65,10 +73,10 @@ first**, because its answer decides whether H is a question worth asking.
 
 | Form field | What to do |
 |---|---|
-| **Your Email Address** | `roycelam@umich.edu` — required, and CDAS forwards the message to it, so it has to be one you read |
+| **Your Email Address** | `[REQUESTER EMAIL]` — required, and CDAS forwards the message to it, so it has to be one you read |
 | **Select a Subject** | **PLCO** — required, and it is the only subject that routes the message to the PLCO team. Choose it **first**: the topic list is not on the page until a subject has been picked, and it appears with `-------` and the five topics. |
 | **Select a Topic** | Message A: **Data Access/Availability**. Message B: **Biospecimen Availability**. The five topics are `Data Access/Availability`, `Biospecimen Availability`, `Biospecimen Application Process`, `Biospecimen Transfer Agreements` and `Tech Support` (read from the live form on 2026-11-13). **There is a dedicated topic for transfer agreements**, which is where message E would have gone: E asked who may sign the transfer agreement, and it would have been filed under `Biospecimen Transfer Agreements` rather than under `Biospecimen Application Process` |
-| **Message** | the block for that message, copied in full. The field carries `maxlength="10000"`, so the limit is enforced by the browser as well as by the server. |
+| **Message** | the text of that message, copied in full from the local copy. The field carries `maxlength="10000"`, so the limit is enforced by the browser as well as by the server. |
 | the box next to *Your Email Address* but with no label | **leave it empty** |
 | the other box with no label | **leave it empty** |
 
@@ -96,28 +104,9 @@ message.
 Subject: **PLCO** · Topic: **Data Access/Availability** · Message:
 
 <!-- BEGIN MESSAGE A -->
-Dear CDAS team,
-
-I am preparing a data-only project proposal for PLCO and would like to confirm the availability of one specific subset before submitting, so that the proposal requests only what exists.
-
-The project would test whether a transcript measurement of two ion channels (KCNN4 and PIEZO1) in serial plasma separates PLCO participants who are diagnosed with lung cancer from matched participants who are not. The analysis is pre-specified and the code is public.
-
-Before submitting, could you tell me, for the PLCO lung-cancer stratum:
-
-1. How many participants were diagnosed with lung cancer, and how many matched participants without lung cancer are available on the same basis?
-
-2. How many of those have a diagnosis date that can be released in a Limited Data Set?
-
-3. Is the visit date of each blood draw available, so that each plasma sample can be aligned to the clinical timeline?
-
-4. Are treatment history and mortality with follow-up time available for both groups?
-
-A count of participants rather than a file listing would be enough for me to size the request and the assays.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message A is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 1,152 characters.
+SHA-256 `7c2c92678732cf288f904163049fa9732c396a6e43e37c8c161f2785ac52e58e`.
 <!-- END MESSAGE A -->
 
 ## 3. Message B — the archived material
@@ -125,28 +114,9 @@ roycelam@umich.edu
 Subject: **PLCO** · Topic: **Biospecimen Availability** · Message:
 
 <!-- BEGIN MESSAGE B -->
-Dear CDAS team,
-
-I am preparing a data-only project proposal for PLCO, and I am also scoping the separate biospecimen route that would give me access to the plasma aliquots and the matched tumour material. Before I draft the EEMS preliminary application, five questions about the lung-cancer stratum:
-
-1. How many lung-cancer participants have plasma archived, and for how many is it available from more than one screening visit rather than one?
-
-2. How many have primary tumour tissue archived and available with the study data? For how many is the archived tissue the primary tumour, rather than a recurrence or a metastasis?
-
-3. What profiling exists for that tissue: whole-exome sequencing, whole-genome sequencing, or targeted sequencing? If more than one is available, please say which. The answer changes how much somatic information I can use.
-
-4. Is a germline DNA sample available for PLCO participants, or a germline genotype set released with the study data? I need to know which positions are heterozygous in each participant, and which of those their tumour has shifted.
-
-5. Is a request for PLCO lung-cancer tumour tissue and germline DNA made through the EEMS preliminary application, and are the deadlines for the coming period published?
-
-The tumour material would be used in two ways: to measure what fraction of tumours express the ion channels the plasma assay reads, so that the assay design carries a tumour-expression gate rather than assuming one, and to establish each participant's own somatic profile, so that plasma reads can be attributed to the tumour rather than to the white cells that make up most of the circulating nucleic acid.
-
-A count of participants rather than a file listing would be enough.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message B is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 1,789 characters.
+SHA-256 `d15fbb22ce3563283835aa09cc0504a830763db2d3f8394ad9f3bf94714e0860`.
 <!-- END MESSAGE B -->
 
 ## 4. Before you send — and the record of what was sent
@@ -156,7 +126,7 @@ roycelam@umich.edu
 - **The limit is 10,000 characters** per message. Both messages here are
   well inside it.
 - **The fields are filled.** The name, the e-mail address and the form's own
-  e-mail field carry `Royce Lam` and `roycelam@umich.edu`. The department
+  e-mail field carry `Royce Lam` and `[REQUESTER EMAIL]`. The department
   and institution were left out of the sign-off; the institutional domain
   identifies the institution, and adding the department would give CDAS one
   more route to the right person. If you want it, it is one line:
@@ -172,10 +142,11 @@ roycelam@umich.edu
   germline SNP that the participant's own tumour shifts. The matched tumour and
   a germline sample are what make that possible, which is why the data
   request carries them as required elements rather than as a convenience.
-- **The two blocks above are now the record of what was sent.** They were
-  submitted verbatim on 2026-11-11 (see §0). Do not edit them to improve the
-  wording: they are the evidence of what CDAS received. If a question has to
-  change, that is a new message, and the old one stays as it was.
+- **The two messages above are the record of what was sent.** They were
+  submitted verbatim on 2026-11-11 (see §0), and the note between each
+  message's markers records the length and the digest of the text that was
+  submitted. If a question has to change, that is a new message, and the old
+  one stays as it was.
 
 ## 5. Which answer decides what
 
@@ -218,26 +189,9 @@ at all, and it has to be answered well before the EEMS deadline of Feb 18.
 Subject: **PLCO** · Topic: **Data Access/Availability** · Message:
 
 <!-- BEGIN MESSAGE C -->
-Dear CDAS team,
-
-I am preparing a data-only project proposal for PLCO and have one eligibility question before I go further.
-
-The instructions for accessing data say that the Principal Investigator, the Data Access Requestor, must be a permanent employee of your institution at a level equivalent to that of an academic professor or a senior researcher, that this individual cannot be a post-doc, trainee or lab technician, and that this individual will register and be responsible for the project, its submission, renewals and close-out. The Signing Official is likewise permanently employed at the institution.
-
-My own situation: I studied at the institution whose e-mail address I am writing from, but I hold no current appointment there and no institutional position at all. I am doing the research myself, and what CDAS requires of the person who submits decides whether this route is open to me, so I would rather ask than have the proposal turned down.
-
-1. Must the Data Access Requestor be a current permanent employee of some institution at professor level or senior-researcher level, with no exception for an individual researcher who holds no institutional appointment?
-
-2. The instructions say the PI will register and that the PI must submit the proposal, while the project overview also says that a proposal may be filled in by someone who is not the PI, for the PI to review and submit. If a professor at an institution is the PI, may that professor register and submit, while I do the work of filling in the fields?
-
-3. For the approved-users list: must every approved user hold a current appointment at the PI's institution, and is an institutional e-mail address at an institution where the person no longer holds an appointment acceptable for that list?
-
-4. If the Data Access Requestor must be a current permanent employee, is there any route by which a researcher without an institutional appointment can take part in a PLCO project, for instance as a collaborator named on a proposal submitted by someone else?
-
-Any of these answers would help. Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message C is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 2,121 characters.
+SHA-256 `b3a878c0d9287dd4defec813e0ea74872a26a6a940c90c79121f324e95dc193d`.
 <!-- END MESSAGE C -->
 
 ## 7. Messages D and E — the biospecimen route
@@ -259,28 +213,9 @@ who signs the transfer agreement is not yet a live one.
 Subject: **PLCO** · Topic: **Biospecimen Application Process** · Message:
 
 <!-- BEGIN MESSAGE D -->
-Dear CDAS team,
-
-I am preparing a preliminary EEMS application for PLCO and have one eligibility question before I go further.
-
-The application process says that if you have your own source of funding and wish to obtain PLCO biospecimens, you should register with CDAS and begin the EEMS Application, and the policies say the biospecimens resource is available to the entire scientific community. The application asks for the contact information of a Principal Investigator. The separate instructions for accessing PLCO data require that Data Access Requestor to be a permanent employee of the submitting institution at professor level or senior-researcher level, and to be the person who registers and submits.
-
-I do not hold a current institutional appointment: I am not employed by any institution, and the work is self-funded. Before I go further I would like to know how that bears on the biospecimen route.
-
-1. May an applicant who holds no current institutional appointment submit an EEMS preliminary application, provided the funding is their own?
-
-2. If the Principal Investigator named on an EEMS application must be a permanent employee at professor level of some institution, must that institution also be the one that holds the transfer agreement for the specimens, or may the applicant be a member of an investigative team based elsewhere?
-
-3. What does the preliminary application require from an applicant in that position — an institutional e-mail address, a CV, an NIH biosketch, an ethics determination, and if so, from which body?
-
-4. Is there a route by which a researcher without an institutional appointment can take part in a PLCO biospecimen study, whether as the applicant or as a member of the investigative team?
-
-I would rather ask than have an application returned on a formality.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message D is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 1,866 characters.
+SHA-256 `7094705082662175c31dd259a1307ad473d3bc6b15e0e70e87f70315736e0ee6`.
 <!-- END MESSAGE D -->
 
 ### Message E — who may sign the transfer agreement — drafted, not sent
@@ -288,24 +223,9 @@ roycelam@umich.edu
 Subject: **PLCO** · Topic: **Biospecimen Transfer Agreements** · Message:
 
 <!-- BEGIN MESSAGE E -->
-Dear CDAS team,
-
-I am preparing an EEMS application for PLCO and have a question about the transfer agreement that goes with it.
-
-The instructions say that recipients of PLCO samples must sign and abide by an NCI Material Transfer Agreement, that extramural investigators are contacted by a member of the NCI Technology Transfer Center to start that process, and that no agreement is needed for projects conducted by NIH employees. My situation is that I would be the applicant for the preliminary application while holding no current institutional appointment, so there is no institution that employs me and could be the counterparty.
-
-1. Can the Material Transfer Agreement for the shipment of specimens be executed with an institution other than the applicant's employer — for example the laboratory that will run the assays, or a host institution that agrees to carry the project?
-
-2. Must the institution that executes the Material Transfer Agreement be the same one that hosts the Principal Investigator named on the application?
-
-3. Whose institutional e-mail address must be used for the CDAS account and for the approved-user list in that arrangement, and must each approved user hold an appointment at the institution that executes the agreement?
-
-Any light you can shed on this before I put an application in would be much appreciated.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message E is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 1,402 characters.
+SHA-256 `d5cd34ca9afd3cd2fa0abbfba93fe5b4d330e8684019fdcd488b629a8166b462`.
 <!-- END MESSAGE E -->
 
 ### What the answers decide
@@ -324,7 +244,7 @@ roycelam@umich.edu
   render, and asterisks around a word look like noise.
 - **The limit is 10,000 characters.** E is 1,402.
 - **The fields are filled.** The name, the e-mail address and the form's own
-  e-mail field carry `Royce Lam` and `roycelam@umich.edu`.
+  e-mail field carry `Royce Lam` and `[REQUESTER EMAIL]`.
 - **The two unlabelled boxes stay empty.** They are anti-spam traps; a
   submission carrying a value in one of them can be discarded without a
   reply.
@@ -341,7 +261,7 @@ roycelam@umich.edu
 ## 9. The reply — what came back
 
 **Three of the four inquiries were answered, on 2026-11-12.** The answers
-arrived by e-mail at `roycelam@umich.edu` and are quoted in full below, so
+arrived by e-mail at `[REQUESTER EMAIL]` and are quoted in full below, so
 that what CDAS said and what this repository does about it can be checked
 against each other.
 
@@ -460,29 +380,14 @@ programme's own timeline, and one of them decides whether the route and the
 EEMS route can be run at the same time.
 
 <!-- BEGIN MESSAGE F -->
-Dear CDAS team,
-
-I am scoping two applications for PLCO — the EEMS preliminary application for biospecimens, and the Request Form for Specimen Verification for PAR-25-248 — and there are four mechanical questions about the PAR route that I cannot answer from the published instructions. I am not filing either application yet; these are questions about how the forms work.
-
-1. The Request Form for Specimen Verification asks for project and PI information, and you state that "Prior to submitting a grant application, applicants must first submit a Request Form for Specimen Verification through the CDAS". Does that request form itself require the Principal Investigator to be a permanent employee of an academic or research institution, or may it name any investigator with a contact address, including an investigator at a company? And must the person filing the form be employed by the same institution as the Principal Investigator?
-
-2. You state that "Investigators are prohibited from submitting an application to both PAR-25-248 and PLCO EEMS at the same time". If an investigator files a Request Form for Specimen Verification but does not submit a grant application, has that investigator submitted "an application to PAR-25-248" for the purposes of that rule?
-
-3. The PAR Request Form instructions state that the form "must be submitted within 3 months of, but no later than 30 days before, the grant due date, and is only valid for that grant cycle", while the CDAS PLCO page states that new PAR Request Forms may be submitted from December 8, 2026 until January 8, 2027. The PAR-25-248 FOA lists an application deadline of October 8, 2027. Which grant cycle does the December 8, 2026 to January 8, 2027 window belong to, and would a Confirmatory Letter issued in that window still be valid for an application due on October 8, 2027?
-
-4. For the EEMS preliminary application, does the named Principal Investigator have to be a permanent employee at professor level of the institution that will hold the Material Transfer Agreement, or may the Principal Investigator be another employee of that institution?
-
-Context, in case it helps: the work is a plasma assay for an electrical marker of a drug-tolerant tumour state, with the per-molecule attribution pre-specified. I am asking these four questions before choosing between the two routes, because the choice depends on the answers and I would rather not take up a reviewer's time with a form that cannot be filed.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message F is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 2,534 characters.
+SHA-256 `7823f1af0e74f1a87c331b9e29b4a650be23c6e31f0c109a443d1f0cd75d196b`.
 <!-- END MESSAGE F -->
 
 **Before it goes.** It is plain text, the field limit is 10,000 characters
 and this is 2,534; the name and the address fields carry `Royce Lam` and
-`roycelam@umich.edu`; the two unlabelled boxes stay empty, because they are
+`[REQUESTER EMAIL]`; the two unlabelled boxes stay empty, because they are
 anti-spam traps and a submission carrying a value in one of them can be
 discarded without a reply; and the topic is Biospecimen Application Process,
 which is the desk that answered the biospecimen route.
@@ -525,48 +430,32 @@ asks "appointment or address" can only be answered with another question.
 the letter does not imply that it does.**
 
 <!-- BEGIN MESSAGE G -->
-Dear CDAS team,
-
-Thank you for the answer on eligibility: that a professor must submit the request, and that I must be part of the institution to have access to the data. I would like to make sure I understand what "part of the institution" means for the approved-users list, because it decides whether I can be listed at all.
-
-The data-access instructions say: "You must list all users who you approve to access the data at your institution. You will be asked to provide their names and institutional e-mail addresses." I hold an e-mail address at the University of Michigan, where I studied, but I hold no current appointment there and I am employed by nobody. Three questions:
-
-1. For the approved-users list, does a researcher need a current appointment at the Principal Investigator's institution, or is a name and an institutional e-mail address at that institution enough? In other words, does "users at your institution" mean people who hold appointments, or people who hold institutional addresses?
-
-2. If a current appointment is required, would a visiting appointment or a formal affiliation satisfy it for this purpose? I ask in a specific form. The University of Michigan has a published mechanism for people who hold no appointment: Standard Practice Guide 601.42, Covered Visitors, under which a sponsoring unit or a faculty sponsor can establish a sponsored affiliation for an academic affiliate, and the eligible categories name a former student of the institution explicitly. That arrangement is not employment. It gives the person a university e-mail address, a directory affiliation and a uniqname, and it is renewable for up to two years, but it creates no HR appointment. Would a researcher holding a sponsored affiliation in that form satisfy "part of the institution" for the approved-users list?
-
-3. If an institutional address alone is enough, would an address held by a former student of the institution, rather than by an employee, be accepted on the list?
-
-I ask because I would rather put the right thing in the proposal than have it returned on a formality, and because I do not want to spend a professor's time on a proposal that cannot succeed.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message G is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 2,233 characters.
+SHA-256 `d67fc9d3705910bea224ef4d50da71746473e3a75531328edb41526132ec25a1`.
 <!-- END MESSAGE G -->
 
 **Before it goes.** It is plain text and 2,233 characters; the name and the
-address fields carry `Royce Lam` and `roycelam@umich.edu`; the two
+address fields carry `Royce Lam` and `[REQUESTER EMAIL]`; the two
 unlabelled boxes stay empty; and the topic is Data Access/Availability,
 which is the desk that answered the eligibility question.
 
 **The form was filled and read back on 2026-11-15 at 18:39 HKT.
 The submission has not been made.** The live form at
-`https://cdas.cancer.gov/contact/` was filled with the text above, and
+`https://cdas.cancer.gov/contact/` was filled with the message text, and
 every field was read back out of the page rather than assumed: the
-e-mail field `roycelam@umich.edu`, Subject `PLCO`,
+e-mail field `[REQUESTER EMAIL]`, Subject `PLCO`,
 Topic `Data Access/Availability`, the two anti-spam fields `id_name` and
-`id_phone` empty, and the message field holding exactly the text between
+`id_phone` empty, and the message field holding the text recorded between
 the markers above — 2,233 characters, no CRLF, no trailing newline, and
-the digest
-`d67fc9d3705910bea224ef4d50da71746473e3a75531328edb41526132ec25a1`.
-The digest is recorded so that the text that was on the form can be
-compared with the text in this repository, and
-`scripts/verify_report_consistency.py` recomputes it from the block
-between the markers, so an edit to the message breaks the check instead
-of passing unnoticed. **Nothing has been submitted.** The form is filled
-and ready; sending it is a separate and irreversible action, and it needs
-an explicit instruction.
+the SHA-256 digest recorded in that note. The digest is recorded so that
+the text that was on the form can be compared with the text held outside
+this repository (`data/_local_only/messages/`);
+`scripts/verify_report_consistency.py` checks that the record states it and
+only it, and `tests/test_cdas_message_g.py` compares it with the local copy
+when that copy is present. **Nothing has been submitted.** The form is
+filled and ready; sending it is a separate and irreversible action, and it
+needs an explicit instruction.
 
 ---
 
@@ -597,38 +486,13 @@ consultant can be the named Principal Investigator, and that the institution
 field can name that status.
 
 <!-- BEGIN MESSAGE H -->
-Dear CDAS team,
-
-Two of your replies have settled the parts of this that I could check by reading, and one question is left that I cannot check by myself. I would like to ask it in a specific form, so that it can be answered yes or no.
-
-What I have established. On 12 November 2026 you told me that a professor must submit the request, that I must be part of the institution to have access to CDAS data, and that a researcher without an appointment can be named as a collaborator but may not access the data without being at the institution that holds the transfer agreement. I understand all three, and I am not asking you to change any of them.
-
-What I am asking about is the third possibility, which is neither a university nor an employer. NIH provides a route for it: an applicant who is not affiliated with an organisation, or who wants to submit independently, "must complete all the required registrations as though they are an organization", there is no cost for any of those registrations, and NIH describes that route as an option for "independent consultants or other individuals not affiliated with an organization". The registration produces an organisation with its own institutional e-mail address and its own institutional signing official. In my case that organisation would consist of me alone, and I would be its principal investigator.
-
-Two records on your own site bear on this. I am not drawing a conclusion from them; I am putting them in front of you so that you can answer in terms of the rule.
-
-First, NLST-43, "Size-Driven Simulation Model for Lung Cancer Screening", approved 3 December 2013, names Deborah Goldwasser, PhD, as Principal Investigator, with Institution "Statistical Consultant" and Position Title "Statistical Consultant". A self-employed consultant can therefore be the named Principal Investigator, and the institution field can name that status.
-
-Second, that same record gives the Principal Investigator's e-mail as a personal address at gmail.com rather than an institutional one, so the field for the Principal Investigator itself does not require an institutional domain. That does not tell me what applies to a user on the approved-users list, which is a different list under a later rule, and I am not treating it as though it did.
-
-Three questions.
-
-1. If a researcher holds no appointment, is employed by nobody, and files through an organisation that he has registered himself under the NIH route for unaffiliated and independent applicants, will CDAS accept that organisation as the institution on a data-only application?
-
-2. If it will, can the same researcher be listed on that application's approved-users list as a user at that institution, with that organisation's institutional e-mail address?
-
-3. If it will not, is the obstacle the institution or the rank? The data-only instructions require the Principal Investigator to be "a permanent employee of your institution at a level equivalent to, but not limited to, that of an academic professor... or senior researcher". Where the registered organisation has one employee, who is also its principal investigator, does that satisfy the requirement as it stands, or would you need something further, and if something further, what?
-
-I ask because this is the one route that does not depend on a professor's time, and because I would rather be told no now than after four months of paperwork. Nothing else about my programme depends on the answer: I have a separate inquiry with you about a sponsored affiliation, and either answer leaves me able to proceed.
-
-Thank you for your help.
-
-Royce Lam
-roycelam@umich.edu
+The text of message H is not reproduced in this repository. It is held in a
+local copy outside the repository's tracked files. Length 3,625 characters.
+SHA-256 `b5a4e226d6ad27790f6dfa153aa2e15b5c6eb8b9d1ab82ddcf74888956509ee0`.
 <!-- END MESSAGE H -->
 
 **Before it goes.** It is plain text, the field limit is 10,000 characters
 and this is 3,625; the name and the address fields carry `Royce Lam` and
-`roycelam@umich.edu`; the two unlabelled boxes stay empty, because they are
+`[REQUESTER EMAIL]`; the two unlabelled boxes stay empty, because they are
 anti-spam traps; and the topic is Data Access/Availability, the desk that
 answered the eligibility question and the desk message G goes to as well.

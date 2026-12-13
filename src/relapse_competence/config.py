@@ -184,7 +184,7 @@ class SimulationConfig:
     """
 
     leukocyte_channel_fraction: float = 0.0
-    """The leukocyte compartment's share of the electrical channel's signal.
+    """The leukocyte compartment's channel level, in tumour-channel units.
 
     The plasma cfDNA pool is not all tumour-derived: most of it is leukocyte
     cfDNA, and if the immune cells express the channel -- KCa3.1 is
@@ -193,9 +193,16 @@ class SimulationConfig:
     rather than the tumour's contribution alone, and the tumour's state is a
     small perturbation on a large background.
 
-    This is that background, as a fraction of the electrical locus's signal,
-    between 0 and 1. Zero is no leukocyte compartment, and reproduces the
-    model without one bit for bit.
+    This is that background's level, in the units the tumour's own channel
+    signal is measured in: the tumour's per-locus signal is its share of the
+    pool times 1 + ``electrical_fold_change`` x the state fraction, so a level
+    of 1 is what other-malignant cells carry. The simulator multiplies this
+    level by the part of the pool that is not tumour, which makes it a level
+    ratio and not a share of the electrical locus's signal; values above 1 are
+    meaningful, and the tumour's own immune infiltrate measures 1.542 in these
+    units against 0.707 and 0.614 for the two arms of the blood reference.
+    Zero is no leukocyte compartment, and reproduces the model without one
+    bit for bit.
     """
 
     attribution_rate: float = 0.0
