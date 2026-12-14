@@ -1,0 +1,92 @@
+panel,series,category,value,n,note
+a,fold_own,GSM10173926,2.73713,16,state / other malignant abundance ratio
+a,fold_own,GSM10173928,2.69011,16,state / other malignant abundance ratio
+a,fold_own,GSM10173931,1.48524,16,state / other malignant abundance ratio
+a,fold_own,GSM10173932,16.33123,16,state / other malignant abundance ratio
+a,fold_own,GSM10173933,32.1644,16,state / other malignant abundance ratio
+a,fold_own,GSM10173934,1.86714,16,state / other malignant abundance ratio
+a,fold_own,GSM10173935,3.31025,16,state / other malignant abundance ratio
+a,fold_own,GSM10173937,6.16227,16,state / other malignant abundance ratio
+a,fold_own,GSM10173938,3.50431,16,state / other malignant abundance ratio
+a,fold_own,GSM10173939,3.55789,16,state / other malignant abundance ratio
+a,fold_own,GSM10173940,1.11915,16,state / other malignant abundance ratio
+a,fold_own,GSM10173944,4.8513,16,state / other malignant abundance ratio
+a,fold_own,GSM10173945,3.97874,16,state / other malignant abundance ratio
+a,fold_own,GSM10173946,1.31187,16,state / other malignant abundance ratio
+a,fold_own,GSM10173947,6.87298,16,state / other malignant abundance ratio
+a,fold_own,GSM10173948,11.95192,16,state / other malignant abundance ratio
+a,median_fold_own,GSE353299,3.5311,16,"median of KCNN4 locus, shown in the legend"
+a,fold_neighbourhood,GSM10173926,0.28851,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173928,0.93596,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173931,0.86761,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173932,1.04023,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173933,1.15648,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173934,1.00382,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173935,1.28872,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173937,1.44553,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173938,1.09681,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173939,1.05886,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173940,1.3627,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173944,1.14943,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173945,1.09811,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173946,0.92853,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173947,0.98295,16,state / other malignant abundance ratio
+a,fold_neighbourhood,GSM10173948,1.00441,16,state / other malignant abundance ratio
+a,median_fold_neighbourhood,GSE353299,1.04954,16,"median of ±50-gene neighbourhood, shown in the legend"
+a,fold_genome_baseline,GSM10173926,1.20334,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173928,1.05936,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173931,1.01,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173932,1.0981,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173933,0.97791,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173934,1.01136,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173935,1.06722,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173937,1.00928,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173938,0.9949,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173939,1.07385,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173940,1.00214,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173944,1.01361,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173945,1.04956,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173946,1.04656,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173947,1.05365,16,state / other malignant abundance ratio
+a,fold_genome_baseline,GSM10173948,1.02858,16,state / other malignant abundance ratio
+a,median_fold_genome_baseline,GSE353299,1.03757,16,"median of Genome-wide baseline, shown in the legend"
+b,mean_percentile_among_control_loci,NSCLC,0.57894,16,"mean over 16 libraries, 300 control loci"
+b,null_mean,NSCLC,0.49757,200,permutation null
+b,null_sd,NSCLC,0.07692,200,permutation null
+b,permutation_p,NSCLC,0.139303,200,permutation null
+b,mean_percentile_among_control_loci,Small cell,0.39491,9,"mean over 9 libraries, 300 control loci"
+b,null_mean,Small cell,0.50477,200,permutation null
+b,null_sd,Small cell,0.11436,200,permutation null
+b,permutation_p,Small cell,0.830846,200,permutation null
+c,effect_in_null_sd,KCNN4,6.8027,9,channel [artefact role: candidate channel]
+c,stouffer_z,KCNN4,5.15192,9,channel [artefact role: candidate channel]
+c,permutation_p,KCNN4,0.004975,9,channel [artefact role: candidate channel]
+c,effect_in_null_sd,KRT14,29.29907,9,power control
+c,stouffer_z,KRT14,15.70338,9,power control
+c,permutation_p,KRT14,0.004975,9,power control
+c,effect_in_null_sd,KRT15,54.29617,9,programme gene [artefact role: candidate channel]
+c,stouffer_z,KRT15,31.41904,9,programme gene [artefact role: candidate channel]
+c,permutation_p,KRT15,0.004975,9,programme gene [artefact role: candidate channel]
+c,effect_in_null_sd,ACTB,-0.49055,5,specificity control
+c,stouffer_z,ACTB,-0.10087,5,specificity control
+c,permutation_p,ACTB,0.820896,5,specificity control
+d,kcnn4_fold_vs_programme_strength,GSM10173933,32.1644,9,programme strength 3.1444
+d,kcnn4_fold_vs_programme_strength,GSM10173935,3.31025,9,programme strength 2.8415
+d,kcnn4_fold_vs_programme_strength,GSM10173937,6.16227,9,programme strength 5.5376
+d,kcnn4_fold_vs_programme_strength,GSM10173938,3.50431,9,programme strength 4.1283
+d,kcnn4_fold_vs_programme_strength,GSM10173939,3.55789,9,programme strength 4.4504
+d,kcnn4_fold_vs_programme_strength,GSM10173940,1.11915,9,programme strength 2.4639
+d,kcnn4_fold_vs_programme_strength,GSM10173945,3.97874,9,programme strength 3.9013
+d,kcnn4_fold_vs_programme_strength,GSM10173946,1.31187,9,programme strength -0.6766
+d,kcnn4_fold_vs_programme_strength,GSM10173947,6.87298,9,programme strength 1.4499
+d,spearman_rho_vs_programme_strength,KCNN4,0.33333,9,GSE353299 across libraries
+d,across_libraries_permutation_p,KCNN4,0.373134,9,GSE353299 across libraries
+d,sclc_effect_in_null_sd,KCNN4,9.95238,5,channel [artefact role: candidate channel]
+d,sclc_stouffer_z,KCNN4,6.64847,5,channel [artefact role: candidate channel]
+d,sclc_permutation_p,KCNN4,0.004975,5,channel [artefact role: candidate channel]
+d,sclc_effect_in_null_sd,CD276,17.02011,5,power control
+d,sclc_stouffer_z,CD276,11.12745,5,power control
+d,sclc_permutation_p,CD276,0.004975,5,power control
+d,sclc_effect_in_null_sd,ACTB,5.13521,3,specificity control
+d,sclc_stouffer_z,ACTB,3.15416,3,specificity control
+d,sclc_permutation_p,ACTB,0.004975,3,specificity control

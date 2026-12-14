@@ -1,0 +1,329 @@
+panel,series,category,value,n,note,source
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173924,0.548967,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173924,0.548967,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173925,0.194166,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173925,0.392612,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173926,0.370403,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173926,0.486012,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173928,0.649758,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173928,0.531454,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173929,0.548967,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173929,0.548967,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173930,0.548967,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173930,0.548967,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173931,0.816803,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173931,0.543706,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173932,0.938466,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173932,0.522602,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173933,0.921379,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173933,0.523514,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173934,0.782539,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173934,0.531756,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173935,0.950507,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173935,0.55813,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173937,0.943178,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173937,0.517782,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173938,0.943718,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173938,0.553022,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173939,0.92161,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173939,0.5607,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173940,0.591838,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173940,0.530672,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173941,0.554358,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173941,0.554358,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173942,0.531338,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173942,0.50615,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173943,0.24175,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173943,0.472933,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173944,0.438821,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173944,0.500873,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173945,0.950754,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173945,0.561236,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173946,0.804042,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173946,0.530033,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173947,0.953481,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173947,0.567587,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,NSCLC/KCNN4/GSM10173948,0.938682,23,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,NSCLC/KCNN4/GSM10173948,0.525507,23,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043712,0.570515,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043712,0.524871,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043713,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043713,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043715,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043715,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043716,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043716,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043717,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043717,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043718,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043718,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043719,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043719,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043721,0.801546,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043721,0.531632,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043723,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043723,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043724,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043724,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043725,0.327354,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043725,0.419648,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/KCNN4/GSM9043726,0.548967,12,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/KCNN4/GSM9043726,0.548967,12,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043712,0.548967,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043712,0.548967,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043713,0.523297,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043713,0.511077,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043715,0.185178,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043715,0.338949,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043716,0.415601,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043716,0.4926,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043717,0.875154,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043717,0.539905,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043718,0.490252,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043718,0.54091,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043719,0.512035,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043719,0.558074,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043720,0.548967,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043720,0.548967,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043721,0.575146,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043721,0.580243,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043722,0.548967,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043722,0.548967,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043723,0.416651,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043723,0.513116,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043724,0.719673,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043724,0.535811,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043725,0.248285,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043725,0.368326,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_realistic_state,SCLC/PIEZO1/GSM9043726,0.169254,14,floor-corrected AUC at the operating point,results/per_patient_localisation/per_patient_localisation.json
+b,auc_localised_corrected_matched_state_0.10,SCLC/PIEZO1/GSM9043726,0.308842,14,"floor-corrected AUC, state fraction matched at 0.10",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_raw,NSCLC/KCNN4,0.005747,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_localised,NSCLC/KCNN4,0.996406,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_localised_corrected,NSCLC/KCNN4,0.909053,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_raw,SCLC/KCNN4,0.005747,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_localised,SCLC/KCNN4,0.9888,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_localised_corrected,SCLC/KCNN4,0.537302,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_raw,SCLC/PIEZO1,0.005747,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_localised,SCLC/PIEZO1,0.977631,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,pooled_auc_localised_corrected,SCLC/PIEZO1,0.540385,800,"pooled control at the operating point, patients per arm",results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,NSCLC/KCNN4/0.0,0.301715,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,NSCLC/KCNN4/0.0,0.949079,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,NSCLC/KCNN4/0.0,0.999132,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,NSCLC/KCNN4/0.5,0.00434,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,NSCLC/KCNN4/0.5,0.005258,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,NSCLC/KCNN4/0.5,0.005258,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,NSCLC/KCNN4/0.9,0.00434,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,NSCLC/KCNN4/0.9,0.005258,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,NSCLC/KCNN4/0.9,0.005258,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,NSCLC/KCNN4/0.99,0.005747,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,NSCLC/KCNN4/0.99,0.005747,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,NSCLC/KCNN4/0.99,0.006767,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/KCNN4/0.0,0.336761,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/KCNN4/0.0,0.465847,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/KCNN4/0.0,0.980176,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/KCNN4/0.5,0.00434,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/KCNN4/0.5,0.005258,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/KCNN4/0.5,0.005258,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/KCNN4/0.9,0.00434,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/KCNN4/0.9,0.00434,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/KCNN4/0.9,0.005258,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/KCNN4/0.99,0.005747,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/KCNN4/0.99,0.005747,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/KCNN4/0.99,0.006767,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/PIEZO1/0.0,0.177121,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/PIEZO1/0.0,0.501706,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/PIEZO1/0.0,0.996109,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/PIEZO1/0.5,0.00434,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/PIEZO1/0.5,0.005258,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/PIEZO1/0.5,0.005258,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/PIEZO1/0.9,0.00434,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/PIEZO1/0.9,0.004799,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/PIEZO1/0.9,0.005258,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_min,SCLC/PIEZO1/0.99,0.005747,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_median,SCLC/PIEZO1/0.99,0.006767,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_raw_max,SCLC/PIEZO1/0.99,0.006767,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,NSCLC/KCNN4/0.0,0.227192,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,NSCLC/KCNN4/0.0,0.770344,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,NSCLC/KCNN4/0.0,0.987193,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,NSCLC/KCNN4/0.5,0.185019,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,NSCLC/KCNN4/0.5,0.785525,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,NSCLC/KCNN4/0.5,0.961128,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,NSCLC/KCNN4/0.9,0.184464,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,NSCLC/KCNN4/0.9,0.785399,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,NSCLC/KCNN4/0.9,0.96116,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,NSCLC/KCNN4/0.99,0.194166,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,NSCLC/KCNN4/0.99,0.782539,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,NSCLC/KCNN4/0.99,0.953481,23,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/KCNN4/0.0,0.350278,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/KCNN4/0.0,0.495891,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/KCNN4/0.0,0.81231,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/KCNN4/0.5,0.325046,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/KCNN4/0.5,0.522559,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/KCNN4/0.5,0.824547,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/KCNN4/0.9,0.323115,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/KCNN4/0.9,0.53498,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/KCNN4/0.9,0.8042,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/KCNN4/0.99,0.327354,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/KCNN4/0.99,0.548967,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/KCNN4/0.99,0.801546,12,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/PIEZO1/0.0,0.186525,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/PIEZO1/0.0,0.516855,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/PIEZO1/0.0,0.925832,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/PIEZO1/0.5,0.150439,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/PIEZO1/0.5,0.510163,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/PIEZO1/0.5,0.870045,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/PIEZO1/0.9,0.149078,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/PIEZO1/0.9,0.504168,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/PIEZO1/0.9,0.858896,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_min,SCLC/PIEZO1/0.99,0.169254,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_median,SCLC/PIEZO1/0.99,0.517666,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+c,leukocyte_sweep_corrected_max,SCLC/PIEZO1/0.99,0.875154,14,per-library AUC across the leukocyte sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,NSCLC/KCNN4/0.01,9,23,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,NSCLC/KCNN4/0.05,10,23,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,NSCLC/KCNN4/0.1,12,23,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,NSCLC/KCNN4/0.25,12,23,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,NSCLC/KCNN4/0.5,12,23,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,NSCLC/KCNN4/1.0,12,23,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,NSCLC/KCNN4/0.0,14,23,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,NSCLC/KCNN4/0.05,13,23,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,NSCLC/KCNN4/0.1,12,23,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,NSCLC/KCNN4/0.2,12,23,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_depth,NSCLC/KCNN4/200000,12,23,libraries clearing K3 at the operating depth,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_depth,NSCLC/KCNN4/2000000,14,23,libraries clearing K3 at the deep depth,results/per_patient_localisation/per_patient_localisation.json
+d,applicability,NSCLC/KCNN4,1.0,545,fraction of MRD-positive participants with an informative position,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/KCNN4/0.01,0,12,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/KCNN4/0.05,1,12,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/KCNN4/0.1,1,12,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/KCNN4/0.25,1,12,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/KCNN4/0.5,1,12,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/KCNN4/1.0,1,12,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/KCNN4/0.0,1,12,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/KCNN4/0.05,1,12,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/KCNN4/0.1,1,12,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/KCNN4/0.2,1,12,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_depth,SCLC/KCNN4/200000,1,12,libraries clearing K3 at the operating depth,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_depth,SCLC/KCNN4/2000000,1,12,libraries clearing K3 at the deep depth,results/per_patient_localisation/per_patient_localisation.json
+d,applicability,SCLC/KCNN4,1.0,545,fraction of MRD-positive participants with an informative position,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/PIEZO1/0.01,1,14,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/PIEZO1/0.05,2,14,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/PIEZO1/0.1,2,14,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/PIEZO1/0.25,2,14,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/PIEZO1/0.5,2,14,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_attribution_rate,SCLC/PIEZO1/1.0,2,14,libraries clearing K3 in the attribution-rate sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/PIEZO1/0.0,4,14,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/PIEZO1/0.05,3,14,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/PIEZO1/0.1,2,14,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_persistent_state_fraction,SCLC/PIEZO1/0.2,1,14,libraries clearing K3 in the state-fraction sweep,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_depth,SCLC/PIEZO1/200000,2,14,libraries clearing K3 at the operating depth,results/per_patient_localisation/per_patient_localisation.json
+d,n_clearing_k3_by_depth,SCLC/PIEZO1/2000000,2,14,libraries clearing K3 at the deep depth,results/per_patient_localisation/per_patient_localisation.json
+d,applicability,SCLC/PIEZO1,1.0,545,fraction of MRD-positive participants with an informative position,results/per_patient_localisation/per_patient_localisation.json
+d,applicability_sweep_auc_localised_corrected,NSCLC/KCNN4/0.5,0.909763,278,informative position rate 0.5; realised applicability 0.5100917431192661; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,NSCLC/KCNN4/0.7,0.890015,368,informative position rate 0.7; realised applicability 0.6752293577981652; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,NSCLC/KCNN4/0.9,0.910463,489,informative position rate 0.9; realised applicability 0.8972477064220183; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,NSCLC/KCNN4/1.0,0.909053,545,informative position rate 1.0; realised applicability 1.0; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/KCNN4/0.5,0.573886,263,informative position rate 0.5; realised applicability 0.48256880733944957; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/KCNN4/0.7,0.592169,376,informative position rate 0.7; realised applicability 0.689908256880734; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/KCNN4/0.9,0.537927,488,informative position rate 0.9; realised applicability 0.8954128440366973; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/KCNN4/1.0,0.537302,545,informative position rate 1.0; realised applicability 1.0; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/PIEZO1/0.5,0.545106,284,informative position rate 0.5; realised applicability 0.5211009174311927; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/PIEZO1/0.7,0.544071,388,informative position rate 0.7; realised applicability 0.7119266055045872; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/PIEZO1/0.9,0.547442,484,informative position rate 0.9; realised applicability 0.8880733944954129; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+d,applicability_sweep_auc_localised_corrected,SCLC/PIEZO1/1.0,0.540385,545,informative position rate 1.0; realised applicability 1.0; n_mrd_positive 545,results/localisation_audit/localisation_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173924,0.548967,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173924,0.465847,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173925,0.194166,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173925,0.301715,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173926,0.370403,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173926,0.648263,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173928,0.649758,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173928,0.890166,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173929,0.548967,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173929,0.465847,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173930,0.548967,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173930,0.465847,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173931,0.816803,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173931,0.963389,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173932,0.938466,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173932,0.99719,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173933,0.921379,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173933,0.993317,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173934,0.782539,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173934,0.988422,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173935,0.950507,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173935,0.995722,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173937,0.943178,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173937,0.995876,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173938,0.943718,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173938,0.994509,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173939,0.92161,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173939,0.993586,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173940,0.591838,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173940,0.72107,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173941,0.554358,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173941,0.630508,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173942,0.531338,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173942,0.591993,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173943,0.24175,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173943,0.403749,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173944,0.438821,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173944,0.745026,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173945,0.950754,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173945,0.997671,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173946,0.804042,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173946,0.949079,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173947,0.953481,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173947,0.999132,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,NSCLC/KCNN4/GSM10173948,0.938682,23,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,NSCLC/KCNN4/GSM10173948,0.993085,23,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043712,0.570515,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043712,0.556876,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043713,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043713,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043715,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043715,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043716,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043716,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043717,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043717,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043718,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043718,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043719,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043719,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043721,0.801546,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043721,0.980176,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043723,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043723,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043724,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043724,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043725,0.327354,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043725,0.336761,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/KCNN4/GSM9043726,0.548967,12,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/KCNN4/GSM9043726,0.465847,12,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043712,0.548967,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043712,0.465847,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043713,0.523297,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043713,0.842742,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043715,0.185178,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043715,0.25627,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043716,0.415601,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043716,0.526757,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043717,0.875154,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043717,0.996109,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043718,0.490252,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043718,0.476656,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043719,0.512035,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043719,0.54687,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043720,0.548967,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043720,0.465847,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043721,0.575146,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043721,0.574377,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043722,0.548967,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043722,0.465847,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043723,0.416651,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043723,0.737971,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043724,0.719673,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043724,0.926314,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043725,0.248285,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043725,0.297954,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json
+e,auc_localised_corrected_attributed,SCLC/PIEZO1/GSM9043726,0.169254,14,per-molecule attribution with the leukocyte compartment,results/per_patient_localisation/per_patient_localisation.json
+e,auc_raw_compartment_free,SCLC/PIEZO1/GSM9043726,0.177121,14,"compartment-free projection, per-patient audit operating point",results/per_patient_audit/per_patient_audit.json

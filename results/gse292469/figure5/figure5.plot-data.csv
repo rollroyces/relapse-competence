@@ -1,0 +1,83 @@
+panel,series,category,value,n,note
+a,detection_percent,KRT17+ state,24.1609,8998,
+a,detection_percent,Other malignant,6.1949,157114,
+a,detection_percent,Immune,6.1396,165565,
+a,counts_per_10000,KRT17+ state,0.72826,8998,
+a,counts_per_10000,Other malignant,0.17064,157114,
+a,counts_per_10000,Immune,0.22096,165565,
+b,detection_ratio,KRT17 ≥ 1,3.90015,8998,
+b,abundance_fold,KRT17 ≥ 1,4.26784,8998,
+b,detection_ratio,KRT17 ≥ 2,3.9667,4717,
+b,abundance_fold,KRT17 ≥ 2,4.0258,4717,
+b,detection_ratio,KRT17+KRT5− vs other malignant,3.26668,5318,
+b,abundance_fold,KRT17+KRT5− vs other malignant,3.6633,5318,
+b,detection_ratio,KRT17+KRT5− vs KRT17−KRT5−,3.82343,5318,
+b,abundance_fold,KRT17+KRT5− vs KRT17−KRT5−,4.4289,5318,
+b,detection_ratio,"KRT17+, KRT5 ≤ 1",3.39284,6326,
+b,abundance_fold,"KRT17+, KRT5 ≤ 1",3.91878,6326,
+c,per_library_detection_ratio,LX1846,0.74145,27,MRD
+c,per_library_detection_ratio,LX1925,1.21195,9,TN
+c,per_library_detection_ratio,LX1966,0.0,1,MRD
+c,per_library_detection_ratio,LX2010,0.0,19,MRD
+c,per_library_detection_ratio,LX2015,0.0,35,TN
+c,per_library_detection_ratio,LX2019,0.0,8,MRD
+c,per_library_detection_ratio,LX2023,0.0,14,MRD
+c,per_library_detection_ratio,MRD2_core1,0.0,1,MRD
+c,per_library_detection_ratio,MRD2_core2,0.0,4,MRD
+c,per_library_detection_ratio,PD1,1.17293,165,PD
+c,per_library_detection_ratio,PD10,0.7376,11,PD
+c,per_library_detection_ratio,PD11,0.0,2,PD
+c,per_library_detection_ratio,PD12,1.04106,456,PD
+c,per_library_detection_ratio,PD13,1.35234,3,PD
+c,per_library_detection_ratio,PD14,1.49856,724,PD
+c,per_library_detection_ratio,PD16,2.55097,257,PD
+c,per_library_detection_ratio,PD17,0.0,2,PD
+c,per_library_detection_ratio,PD2,0.0,19,PD
+c,per_library_detection_ratio,PD21,1.74815,143,PD
+c,per_library_detection_ratio,PD23,0.0,1,PD
+c,per_library_detection_ratio,PD24,3.36288,736,PD
+c,per_library_detection_ratio,PD25,1.39105,2072,PD
+c,per_library_detection_ratio,PD26,1.52529,2228,PD
+c,per_library_detection_ratio,PD27,0.0,7,PD
+c,per_library_detection_ratio,PD28,1.95443,502,PD
+c,per_library_detection_ratio,PD29,3.0714,128,PD
+c,per_library_detection_ratio,PD3,0.60081,32,PD
+c,per_library_detection_ratio,PD4,0.72222,63,PD
+c,per_library_detection_ratio,PD5,4.92784,36,PD
+c,per_library_detection_ratio,PD6,2.74538,18,PD
+c,per_library_detection_ratio,PD7,1.02918,142,PD
+c,per_library_detection_ratio,PD8,3.56564,2,PD
+c,per_library_detection_ratio,PD9,0.0,19,PD
+c,per_library_detection_ratio,TN10,0.0,12,TN
+c,per_library_detection_ratio,TN11,12.84929,94,TN
+c,per_library_detection_ratio,TN13,10.39035,38,TN
+c,per_library_detection_ratio,TN14,16.84118,34,TN
+c,per_library_detection_ratio,TN15,0.0,4,TN
+c,per_library_detection_ratio,TN17,12.13418,221,TN
+c,per_library_detection_ratio,TN18,0.0,19,TN
+c,per_library_detection_ratio,TN19,0.0,2,TN
+c,per_library_detection_ratio,TN2,63.91111,30,TN
+c,per_library_detection_ratio,TN20,1.44513,13,TN
+c,per_library_detection_ratio,TN21,0.0,2,TN
+c,per_library_detection_ratio,TN22,0.0,3,TN
+c,per_library_detection_ratio,TN23,0.0,9,TN
+c,per_library_detection_ratio,TN24,0.0,4,TN
+c,per_library_detection_ratio,TN25,4.45064,96,TN
+c,per_library_detection_ratio,TN26,3.0688,185,TN
+c,per_library_detection_ratio,TN3,1.39751,135,TN
+c,per_library_detection_ratio,TN4,7.7,5,TN
+c,per_library_detection_ratio,TN5,4.43533,78,TN
+c,per_library_detection_ratio,TN6,40.0,60,TN
+c,per_library_detection_ratio,TN7,0.0,3,TN
+c,per_library_detection_ratio,TN8,5.4002,47,TN
+c,per_library_detection_ratio,TN9,3.891,18,TN
+c,leave_one_out_pooled_range,min,2.56314,74,library omitted
+c,leave_one_out_pooled_range,max,4.91695,74,library omitted
+c,count_above_one,libraries,30,56,detection_ratio > 1
+c,count_at_zero,libraries,22,56,detection_ratio == 0
+d,pooled_detection_ratio,Treatment-naive,4.84349,1156,
+d,pooled_detection_ratio,Residual disease,0.30597,74,
+d,pooled_detection_ratio,Progression,1.65724,7768,
+d,state_percent_of_tumour,Treatment-naive,1.09244,105818,tumour nuclei
+d,state_percent_of_tumour,Residual disease,0.46939,15765,tumour nuclei
+d,state_percent_of_tumour,Progression,17.44481,44529,tumour nuclei

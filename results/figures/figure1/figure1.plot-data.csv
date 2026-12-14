@@ -1,0 +1,120 @@
+panel,series,category,value,n,note
+a,cell_count_by_compartment,T and NK cells,42096,42096,Immune
+a,cell_count_by_compartment,B and plasma cells,17536,17536,Immune
+a,cell_count_by_compartment,Myeloid,13202,13202,Immune
+a,cell_count_by_compartment,Malignant,10718,10718,Malignant
+a,cell_count_by_compartment,Fibroblast,8965,8965,Other
+a,cell_count_by_compartment,Endothelial,3121,3121,Other
+a,cell_count_by_compartment,Unassigned,1988,1988,Other
+a,cells_by_timepoint,Treatment-naive,47117,11,all QC-passed cells
+a,malignant_cells_by_timepoint,Treatment-naive,4069,11,
+a,cells_by_timepoint,Osimertinib MRD,33079,7,all QC-passed cells
+a,malignant_cells_by_timepoint,Osimertinib MRD,3115,7,
+a,cells_by_timepoint,Osimertinib progression,8656,6,all QC-passed cells
+a,malignant_cells_by_timepoint,Osimertinib progression,2655,6,
+a,cells_by_timepoint,Progression,8774,1,all QC-passed cells
+a,malignant_cells_by_timepoint,Progression,879,1,
+b,basaloid_programme_state,KRT17 ≥ 1 transcript,0.444317,3978,
+b,basaloid_programme_other_malignant,KRT17 ≥ 1 transcript,0.051214,6740,
+b,basaloid_programme_state,KRT17 ≥ 2 transcripts,0.488893,3526,
+b,basaloid_programme_other_malignant,KRT17 ≥ 2 transcripts,0.054066,7192,
+b,basaloid_programme_state,KRT17 top decile,0.918897,1072,
+b,basaloid_programme_other_malignant,KRT17 top decile,0.1169,9646,
+b,basaloid_programme_state,KRT17+KRT5− source gate,0.195178,2966,
+b,basaloid_programme_other_malignant,KRT17+KRT5− source gate,0.197856,7752,
+b,basaloid_programme_state,KRT17+KRT5− source gate (programme ex-KRT5),0.260237,2966,"programme ex-KRT5 (KRT6A, KRT14, KRT15)"
+b,basaloid_programme_other_malignant,KRT17+KRT5− source gate (programme ex-KRT5),0.188927,7752,"programme ex-KRT5 (KRT6A, KRT14, KRT15)"
+c,detection_percent_yap1_positive,KCNN4,45.877325,3978,"State cells (n = 3,978)"
+c,detection_percent_yap1_negative,KCNN4,15.445104,6740,"Other malignant (n = 6,740)"
+c,detection_percent_immune,KCNN4,9.800368,72834,"Immune (n = 72,834)"
+c,bh_adjusted_p,KCNN4,1.0627799825970324e-274,3978,"two-sided Mann-Whitney U, Benjamini-Hochberg"
+c,detection_percent_yap1_positive,PIEZO1,44.067371,3978,"State cells (n = 3,978)"
+c,detection_percent_yap1_negative,PIEZO1,35.593472,6740,"Other malignant (n = 6,740)"
+c,detection_percent_immune,PIEZO1,7.742263,72834,"Immune (n = 72,834)"
+c,bh_adjusted_p,PIEZO1,2.1084763462438565e-10,3978,"two-sided Mann-Whitney U, Benjamini-Hochberg"
+c,detection_percent_yap1_positive,CACNA1E,0.628457,3978,"State cells (n = 3,978)"
+c,detection_percent_yap1_negative,CACNA1E,1.839763,6740,"Other malignant (n = 6,740)"
+c,detection_percent_immune,CACNA1E,0.096109,72834,"Immune (n = 72,834)"
+c,bh_adjusted_p,CACNA1E,3.881013687023424e-07,3978,"two-sided Mann-Whitney U, Benjamini-Hochberg"
+c,detection_percent_yap1_positive,KCNA3,0.57818,3978,"State cells (n = 3,978)"
+c,detection_percent_yap1_negative,KCNA3,4.25816,6740,"Other malignant (n = 6,740)"
+c,detection_percent_immune,KCNA3,7.885054,72834,"Immune (n = 72,834)"
+c,bh_adjusted_p,KCNA3,1.691030482294329e-27,3978,"two-sided Mann-Whitney U, Benjamini-Hochberg"
+c,detection_percent_yap1_positive,TMEM150C,4.952237,3978,"State cells (n = 3,978)"
+c,detection_percent_yap1_negative,TMEM150C,6.172107,6740,"Other malignant (n = 6,740)"
+c,detection_percent_immune,TMEM150C,0.851251,72834,"Immune (n = 72,834)"
+c,bh_adjusted_p,TMEM150C,0.006284878880078802,3978,"two-sided Mann-Whitney U, Benjamini-Hochberg"
+c,detection_percent_yap1_positive,STOML3,0.502765,3978,"State cells (n = 3,978)"
+c,detection_percent_yap1_negative,STOML3,0.504451,6740,"Other malignant (n = 6,740)"
+c,detection_percent_immune,STOML3,0.002746,72834,"Immune (n = 72,834)"
+c,bh_adjusted_p,STOML3,0.9880814766395452,3978,"two-sided Mann-Whitney U, Benjamini-Hochberg"
+c,detection_percent_yap1_positive,PIEZO2,2.011061,3978,"State cells (n = 3,978)"
+c,detection_percent_yap1_negative,PIEZO2,1.023739,6740,"Other malignant (n = 6,740)"
+c,detection_percent_immune,PIEZO2,0.295192,72834,"Immune (n = 72,834)"
+c,bh_adjusted_p,PIEZO2,4.142260115216285e-05,3978,"two-sided Mann-Whitney U, Benjamini-Hochberg"
+d,per_library_detection_ratio,GSM10173924,1.758333,12,treatment_naive
+d,per_library_detection_ratio,GSM10173925,4.913793,4,osi_progression
+d,per_library_detection_ratio,GSM10173926,3.370435,23,osi_progression
+d,per_library_detection_ratio,GSM10173928,3.1125,32,treatment_naive
+d,per_library_detection_ratio,GSM10173929,1.858537,5,treatment_naive
+d,per_library_detection_ratio,GSM10173930,0.0,3,osi_progression
+d,per_library_detection_ratio,GSM10173931,1.66205,57,treatment_naive
+d,per_library_detection_ratio,GSM10173932,6.915254,59,treatment_naive
+d,per_library_detection_ratio,GSM10173933,23.693503,118,osi_mrd
+d,per_library_detection_ratio,GSM10173934,1.1,20,osi_mrd
+d,per_library_detection_ratio,GSM10173935,2.971346,1238,osi_progression
+d,per_library_detection_ratio,GSM10173937,5.387794,429,progression
+d,per_library_detection_ratio,GSM10173938,2.919497,159,treatment_naive
+d,per_library_detection_ratio,GSM10173939,3.494318,132,osi_mrd
+d,per_library_detection_ratio,GSM10173940,1.151717,168,treatment_naive
+d,per_library_detection_ratio,GSM10173941,1.986111,16,osi_progression
+d,per_library_detection_ratio,GSM10173942,7.0,3,treatment_naive
+d,per_library_detection_ratio,GSM10173943,25.2,10,treatment_naive
+d,per_library_detection_ratio,GSM10173944,2.899729,54,treatment_naive
+d,per_library_detection_ratio,GSM10173945,2.459893,187,osi_mrd
+d,per_library_detection_ratio,GSM10173946,2.796597,1058,osi_mrd
+d,per_library_detection_ratio,GSM10173947,7.231496,127,osi_mrd
+d,per_library_detection_ratio,GSM10173948,6.045455,44,osi_mrd
+d,leave_one_out_pooled_detection_ratio,min,2.686155,25,library omitted
+d,leave_one_out_pooled_detection_ratio,max,3.637741,25,library omitted
+d,pooled_detection_ratio_by_timepoint,Treatment-naive,2.326663,559,
+d,pooled_detection_ratio_by_timepoint,Osimertinib MRD,3.878267,1686,
+d,pooled_detection_ratio_by_timepoint,Osimertinib progression,3.559229,1304,
+d,pooled_detection_ratio_by_timepoint,Progression,5.387794,429,
+e,detection_percent_state,ACTB,99.497235,3978,State cells
+e,detection_percent_other_malignant,ACTB,95.489614,6740,Other malignant cells
+e,detection_percent_state,EPCAM,85.847159,3978,State cells
+e,detection_percent_other_malignant,EPCAM,74.094955,6740,Other malignant cells
+e,detection_percent_state,KRT8,96.003017,3978,State cells
+e,detection_percent_other_malignant,KRT8,82.433234,6740,Other malignant cells
+e,detection_percent_state,PTPRC,7.591755,3978,State cells
+e,detection_percent_other_malignant,PTPRC,5.178042,6740,Other malignant cells
+f,per_library_state_fraction_percent,GSM10173924,5.381166,223,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173927,0.0,1134,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173928,16.161616,198,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173929,3.787879,132,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173931,44.186047,129,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173932,36.645963,161,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173938,42.972973,370,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173940,34.42623,488,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173942,12.5,24,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173943,1.945525,514,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173944,7.758621,696,Treatment-naive
+f,per_library_state_fraction_percent,GSM10173933,27.895981,423,Osimertinib MRD
+f,per_library_state_fraction_percent,GSM10173934,31.25,64,Osimertinib MRD
+f,per_library_state_fraction_percent,GSM10173939,39.169139,337,Osimertinib MRD
+f,per_library_state_fraction_percent,GSM10173945,61.92053,302,Osimertinib MRD
+f,per_library_state_fraction_percent,GSM10173946,64.907975,1630,Osimertinib MRD
+f,per_library_state_fraction_percent,GSM10173947,53.138075,239,Osimertinib MRD
+f,per_library_state_fraction_percent,GSM10173948,36.666667,120,Osimertinib MRD
+f,per_library_state_fraction_percent,GSM10173925,0.696864,574,Osimertinib progression
+f,per_library_state_fraction_percent,GSM10173926,4.80167,479,Osimertinib progression
+f,per_library_state_fraction_percent,GSM10173930,3.896104,77,Osimertinib progression
+f,per_library_state_fraction_percent,GSM10173935,92.457058,1339,Osimertinib progression
+f,per_library_state_fraction_percent,GSM10173936,74.074074,27,Osimertinib progression
+f,per_library_state_fraction_percent,GSM10173941,10.062893,159,Osimertinib progression
+f,per_library_state_fraction_percent,GSM10173937,48.805461,879,Progression
+f,pooled_state_fraction_percent,Treatment-naive,13.738019,4069,
+f,pooled_state_fraction_percent,Osimertinib MRD,54.125201,3115,
+f,pooled_state_fraction_percent,Osimertinib progression,49.114878,2655,
+f,pooled_state_fraction_percent,Progression,48.805461,879,

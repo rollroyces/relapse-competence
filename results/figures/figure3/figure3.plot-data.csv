@@ -1,0 +1,89 @@
+panel,series,category,value,n,note
+b,level_model_units,Tumour state,3.69794,3978,
+b,level_counts_per_10k,Tumour state,0.519217,3978,"counts per 10,000 after normalisation"
+b,level_model_units,Other malig.,1.0,6740,
+b,level_counts_per_10k,Other malig.,0.140407,6740,"counts per 10,000 after normalisation"
+b,level_model_units,Tumour immune,1.54213,72834,
+b,level_counts_per_10k,Tumour immune,0.216526,72834,"counts per 10,000 after normalisation"
+b,level_model_units,Blood 5′ arm,0.70718,16767,
+b,level_counts_per_10k,Blood 5′ arm,0.099294,16767,"counts per 10,000 after normalisation"
+b,donor_range_model_units,Blood 5′ arm (min),0.55675,8,day-0 donor minimum
+b,donor_range_model_units,Blood 5′ arm (max),0.92752,8,day-0 donor maximum
+b,level_model_units,Blood 3′ arm,0.61392,53364,
+b,level_counts_per_10k,Blood 3′ arm,0.086199,53364,"counts per 10,000 after normalisation"
+b,donor_range_model_units,Blood 3′ arm (min),0.37063,8,day-0 donor minimum
+b,donor_range_model_units,Blood 3′ arm (max),0.95711,8,day-0 donor maximum
+b,state_share_percent,1% tumour DNA (Blood PBMC 5′),2.0114,,"leukocyte level 0.0993 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+b,state_share_percent,3% tumour DNA (Blood PBMC 5′),5.81622,,"leukocyte level 0.0993 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+b,state_share_percent,10% tumour DNA (Blood PBMC 5′),17.21144,,"leukocyte level 0.0993 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+b,state_share_percent,30% tumour DNA (Blood PBMC 5′),39.09689,,"leukocyte level 0.0993 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+b,state_share_percent,1% tumour DNA (Tumour immune),0.93686,,"leukocyte level 0.2165 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+b,state_share_percent,3% tumour DNA (Tumour immune),2.79198,,"leukocyte level 0.2165 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+b,state_share_percent,10% tumour DNA (Tumour immune),9.09589,,"leukocyte level 0.2165 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+b,state_share_percent,30% tumour DNA (Tumour immune),25.62972,,"leukocyte level 0.2165 counts per 10,000; state fraction 0.392 from per_sample[*].state_positive_fraction_of_malignant where treatment == 'Osi_MRD' (median of 7 libraries) (exact 0.3916913946587537); mean tumour level 0.288901"
+c,auc_raw,leukocyte fraction 0,0.992862,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 1e-06,0.807601,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 1e-05,0.008829,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.0001,0.009239,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.001,0.004995,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.01,0.005742,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.08,0.007229,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.5,0.005258,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.61,0.005258,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.71,0.005258,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.9,0.005258,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_raw,leukocyte fraction 0.99,0.005747,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0,0.992862,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 1e-06,0.990713,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 1e-05,0.961547,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.0001,0.827612,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.001,0.653586,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.01,0.485499,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.08,0.548626,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.5,0.511101,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.61,0.507958,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.71,0.505788,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.9,0.503381,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_attributable,leukocyte fraction 0.99,0.516823,800,NSCLC/KCNN4; tumour share multiplier 1; 0 reference loci
+c,auc_reference_corrected,leukocyte fraction 0,0.994921,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 1e-06,0.978941,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 1e-05,0.959336,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.0001,0.800653,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.001,0.592315,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.01,0.464748,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.08,0.4561,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.5,0.440498,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.61,0.446804,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.71,0.444224,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.9,0.442361,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,auc_reference_corrected,leukocyte fraction 0.99,0.447539,800,NSCLC/KCNN4; tumour share multiplier 1; 20 reference loci
+c,inversion_crossover,lower bound (leukocyte fraction),1e-06,,raw AUC is above chance at this fraction
+c,inversion_crossover,upper bound (leukocyte fraction),1e-05,,raw AUC is below chance at this fraction
+c,calibrated_leukocyte_level,0.08,0.08,,"neutrophil-only bound: HPA bulk sorted neutrophils 1.1 nTPM against 10.2 nTPM total PBMC, bridged by nTPM/100 and divided by the tumour's other-malignant level 0.1404"
+c,calibrated_leukocyte_level,0.61,0.61,,"blood 10x 3' day 0: 0.0862 counts per 10,000 divided by the tumour's other-malignant level 0.1404"
+c,calibrated_leukocyte_level,0.71,0.71,,"blood 10x 5' day 0: 0.0993 counts per 10,000 divided by the tumour's other-malignant level 0.1404"
+c,panel_annotation,patients per arm,800,,calibrated audit operating point
+c,panel_annotation,reads per locus,200000,,calibrated audit operating point
+c,panel_annotation,total loci,200,,calibrated audit operating point
+d,auc_reference_corrected,"depth 200,000 x, 5 reference loci",0.377141,800,"40,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 200,000 x, 5 reference loci",0.501561,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 2,000,000 x, 5 reference loci",0.501147,800,"400,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 2,000,000 x, 5 reference loci",0.487211,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 20,000,000 x, 5 reference loci",0.468138,800,"4,000,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 20,000,000 x, 5 reference loci",0.549513,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 200,000 x, 20 reference loci",0.447539,800,"40,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 200,000 x, 20 reference loci",0.522059,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 2,000,000 x, 20 reference loci",0.581533,800,"400,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 2,000,000 x, 20 reference loci",0.579569,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 20,000,000 x, 20 reference loci",0.536361,800,"4,000,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 20,000,000 x, 20 reference loci",0.538587,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 200,000 x, 50 reference loci",0.513265,800,"40,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 200,000 x, 50 reference loci",0.46561,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 2,000,000 x, 50 reference loci",0.550637,800,"400,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 2,000,000 x, 50 reference loci",0.567007,800,"oracle-corrected, same configuration"
+d,auc_reference_corrected,"depth 20,000,000 x, 50 reference loci",0.511539,800,"4,000,000,000 reads per draw; clears K3: False"
+d,auc_attributable,"depth 20,000,000 x, 50 reference loci",0.542633,800,"oracle-corrected, same configuration"
+d,panel_annotation,K3 threshold,0.65,,operating point criterion
+d,panel_annotation,best oracle-corrected AUC,0.579569,,over the nine configurations
+e,median_tumour_cfDNA_share,Non-relapsing,1.703030303030303e-06,800,NSCLC/KCNN4; tumour share multiplier 1; leukocyte fraction 0; 0 reference loci
+e,median_tumour_cfDNA_share,Relapsing,0.0003091818181818182,800,NSCLC/KCNN4; tumour share multiplier 1; leukocyte fraction 0; 0 reference loci
