@@ -291,8 +291,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     for document, name in ((cover, "PI cover sheet"), (letter, "Signing Official letter")):
         check(
-            f"the {name} has a ruled line to sign on",
             "Signature: __" in document,
+            f"the {name} has a ruled line to sign on",
         )
 
     # --- the runbook and the scoping inquiry ---
@@ -304,8 +304,8 @@ def main(argv: list[str] | None = None) -> int:
     ):
         check(url in runbook, f"the runbook does not carry {url}")
     check(
-        "the runbook marks the points an agent cannot cross",
         runbook.count("[GATE]") >= 3,
+        "the runbook marks the points an agent cannot cross",
     )
     # The text of message A is outside the repository, so what the document
     # has to carry is the record of what it asks: §9.6 says message A is the
@@ -358,45 +358,45 @@ def main(argv: list[str] | None = None) -> int:
         )
     for field in ("Your Email Address", "Select a Subject", "Select a Topic", "Message"):
         check(
-            f"the scoping inquiry maps the form field {field!r}",
             field in inquiry,
+            f"the scoping inquiry maps the form field {field!r}",
         )
     check(
-        "the scoping inquiry has no field left unfilled",
         "[TO FILL:" not in inquiry,
+        "the scoping inquiry has no field left unfilled",
     )
     check(
-        "the scoping inquiry names the PLCO subject",
         "**PLCO**" in inquiry,
+        "the scoping inquiry names the PLCO subject",
     )
     for topic in ("Data Access/Availability", "Biospecimen Availability"):
         check(
-            f"the scoping inquiry names the topic {topic!r}",
             topic in inquiry,
+            f"the scoping inquiry names the topic {topic!r}",
         )
     check(
-        "the scoping inquiry warns about the anti-spam boxes",
         "leave it empty" in inquiry.lower() and "antispam1" in inquiry,
+        "the scoping inquiry warns about the anti-spam boxes",
     )
     check(
-        "the scoping inquiry warns against the newsletter form",
         "govdelivery" in inquiry,
+        "the scoping inquiry warns against the newsletter form",
     )
     # The sending record. The form issues no inquiry number, so the date and
-    # the length of each message are the only evidence that the two messages
+    # the length of each message are the only evidence that the four messages
     # went out; they have to be in the document, and the lengths have to be
-    # the lengths of the messages.
+    # the lengths the notes record for the messages.
     check(
-        "the scoping inquiry records the sending date",
         "2026-11-11" in inquiry,
+        "the scoping inquiry records the sending date",
     )
     check(
-        "the scoping inquiry records that the form issues no inquiry number",
         "no inquiry number" in inquiry,
+        "the scoping inquiry records that the form issues no inquiry number",
     )
     check(
-        "the scoping inquiry records the confirmation the form returned",
         "Your message was sent successfully" in inquiry,
+        "the scoping inquiry records the confirmation the form returned",
     )
     for tag, topic in (
         ("A", "Data Access/Availability"),
@@ -420,8 +420,9 @@ def main(argv: list[str] | None = None) -> int:
             continue
         cells = [c.strip() for c in rows[0].strip("|").split("|")]
         check(
-            f"the sending record for message {tag} names the subject and topic",
             len(cells) == 5 and cells[1] == "PLCO" and cells[2] == topic,
+            f"the sending record for message {tag} does not name the subject "
+            "and topic",
         )
         check(
             len(cells) == 5
@@ -430,17 +431,22 @@ def main(argv: list[str] | None = None) -> int:
             f"the sending record for message {tag} does not quote the length "
             "the note records for the message that was sent",
         )
+        # The first three went out on 2026-11-11 and the eligibility question
+        # on the 12th, because the first three were all queued for the same
+        # morning on CDAS's side.
+        sent_on = "2026-11-12" if tag == "D" else "2026-11-11"
         check(
-            f"the sending record for message {tag} carries the date it was sent",
-            len(cells) == 5 and cells[4].startswith("2026-11-11"),
+            len(cells) == 5 and cells[4].startswith(sent_on),
+            f"the sending record for message {tag} does not carry the date it "
+            "was sent",
         )
     check(
-        "the runbook records that the scoping inquiry was sent",
         "2026-11-11" in runbook and "has been sent" in runbook,
+        "the runbook records that the scoping inquiry was sent",
     )
     check(
-        "the runbook says the form issues no inquiry number",
         "no inquiry number" in runbook,
+        "the runbook says the form issues no inquiry number",
     )
     # Every place the package quotes the description's word count back at
     # the reader has to agree with the checker. The cap is CDAS's number,
@@ -462,9 +468,9 @@ def main(argv: list[str] | None = None) -> int:
     # "the text between the markers" ambiguous for a reader, even when the
     # extractor happens to take the first one and the content is unaffected.
     check(
-        "the project description has one begin marker and one end marker",
         details.count(DESCRIPTION_BEGIN) == 1
         and details.count(DESCRIPTION_END) == 1,
+        "the project description has one begin marker and one end marker",
     )
 
     # The field map has to point at the section that actually holds the
