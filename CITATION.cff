@@ -8,13 +8,14 @@ abstract: >-
   threshold calibration, and reports lead time against the published bar.
 type: software
 version: 0.1.0
-date-released: "2026-11-06"
+date-released: "2026-12-14"
 license: AGPL-3.0-or-later
 repository-code: "https://github.com/rollroyces/relapse-competence"
 url: "https://github.com/rollroyces/relapse-competence"
 authors:
   - family-names: Lam
-    given-names: Royce
+    given-names: Yu Ching
+    affiliation: Independent Researcher
 keywords:
   - cfDNA
   - MRD
