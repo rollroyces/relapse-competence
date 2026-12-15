@@ -1,0 +1,8 @@
+{
+  "upload_type": "software",
+  "creators": [
+    { "name": "Lam, Yu Ching", "affiliation": "Independent Researcher" }
+  ],
+  "license": "agpl-3.0-or-later",
+  "access_right": "open"
+}
