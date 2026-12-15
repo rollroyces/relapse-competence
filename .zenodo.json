@@ -3,6 +3,8 @@
   "creators": [
     { "name": "Lam, Yu Ching", "affiliation": "Independent Researcher" }
   ],
+  "description": "Longitudinal cfDNA modelling for the relapse-competent state, with an executable evidence chain. Reproduces the Poisson floor of ctDNA detection, compares tumour-informed MRD and sequential detection under held-out threshold calibration, and reports lead time against the published bar.",
+  "keywords": ["cfDNA", "MRD", "liquid biopsy", "relapse", "longitudinal monitoring"],
   "license": "agpl-3.0-or-later",
   "access_right": "open"
 }
